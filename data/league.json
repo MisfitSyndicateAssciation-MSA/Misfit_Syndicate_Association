@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 12,
-  "updatedAt": "2026-11-28T13:42:47.550264+00:00",
+  "updatedAt": "2026-11-28T21:24:29.608561+00:00",
   "standings": [
     {
       "rank": 1,
@@ -192,8 +192,8 @@
       "homeTeamId": 12,
       "awayScore": 58.4,
       "homeScore": 141.0,
-      "awayProjection": 144.55,
-      "homeProjection": 190.06
+      "awayProjection": 144.54,
+      "homeProjection": 191.78
     },
     {
       "week": 12,
@@ -201,8 +201,8 @@
       "homeTeamId": 6,
       "awayScore": 3.9,
       "homeScore": 38.9,
-      "awayProjection": 109.28,
-      "homeProjection": 153.42
+      "awayProjection": 109.29,
+      "homeProjection": 153.44
     },
     {
       "week": 12,
@@ -210,8 +210,8 @@
       "homeTeamId": 9,
       "awayScore": 35.5,
       "homeScore": 27.1,
-      "awayProjection": 113.49,
-      "homeProjection": 124.75
+      "awayProjection": 113.48,
+      "homeProjection": 124.87
     },
     {
       "week": 12,
@@ -220,7 +220,7 @@
       "awayScore": 37.7,
       "homeScore": 32.4,
       "awayProjection": 83.95,
-      "homeProjection": 108.67
+      "homeProjection": 108.69
     },
     {
       "week": 12,
@@ -228,7 +228,7 @@
       "homeTeamId": 11,
       "awayScore": 54.6,
       "homeScore": 45.5,
-      "awayProjection": 140.0,
+      "awayProjection": 140.02,
       "homeProjection": 109.82
     }
   ],
@@ -414,7 +414,7 @@
         "nflTeam": "CAR",
         "lineupSlot": "WR",
         "lineupSlotId": 4,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": 4239996,
@@ -814,7 +814,7 @@
         "nflTeam": "CAR",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": 4035687,
@@ -1326,7 +1326,7 @@
         "nflTeam": "NE",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "OUT"
+        "injuryStatus": "INJURY_RESERVE"
       },
       {
         "playerId": 4431459,
@@ -1724,8 +1724,8 @@
         "name": "Buccaneers D/ST",
         "position": "D/ST",
         "nflTeam": "TB",
-        "lineupSlot": "D/ST",
-        "lineupSlotId": 16,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -1751,8 +1751,8 @@
         "name": "Commanders D/ST",
         "position": "D/ST",
         "nflTeam": "WAS",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
+        "lineupSlot": "D/ST",
+        "lineupSlotId": 16,
         "injuryStatus": "ACTIVE"
       }
     ]
