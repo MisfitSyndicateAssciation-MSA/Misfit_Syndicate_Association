@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 12,
-  "updatedAt": "2026-11-29T10:54:28.161316+00:00",
+  "updatedAt": "2026-11-29T19:01:10.224081+00:00",
   "standings": [
     {
       "rank": 1,
@@ -190,46 +190,46 @@
       "week": 12,
       "awayTeamId": 4,
       "homeTeamId": 12,
-      "awayScore": 58.4,
-      "homeScore": 141.0,
-      "awayProjection": 144.54,
-      "homeProjection": 191.78
+      "awayScore": 72.0,
+      "homeScore": 152.1,
+      "awayProjection": 126.69,
+      "homeProjection": 194.58
     },
     {
       "week": 12,
       "awayTeamId": 3,
       "homeTeamId": 6,
-      "awayScore": 3.9,
-      "homeScore": 38.9,
-      "awayProjection": 109.29,
-      "homeProjection": 153.46
+      "awayScore": 33.6,
+      "homeScore": 48.4,
+      "awayProjection": 117.24,
+      "homeProjection": 126.02
     },
     {
       "week": 12,
       "awayTeamId": 5,
       "homeTeamId": 9,
-      "awayScore": 35.5,
-      "homeScore": 27.1,
-      "awayProjection": 113.62,
-      "homeProjection": 124.88
+      "awayScore": 54.4,
+      "homeScore": 42.8,
+      "awayProjection": 113.39,
+      "homeProjection": 104.11
     },
     {
       "week": 12,
       "awayTeamId": 10,
       "homeTeamId": 8,
-      "awayScore": 37.7,
-      "homeScore": 32.4,
-      "awayProjection": 83.93,
-      "homeProjection": 108.7
+      "awayScore": 59.4,
+      "homeScore": 55.0,
+      "awayProjection": 90.09,
+      "homeProjection": 110.57
     },
     {
       "week": 12,
       "awayTeamId": 1,
       "homeTeamId": 11,
-      "awayScore": 54.6,
-      "homeScore": 45.5,
-      "awayProjection": 140.02,
-      "homeProjection": 109.82
+      "awayScore": 69.1,
+      "homeScore": 56.7,
+      "awayProjection": 133.03,
+      "homeProjection": 103.39
     }
   ],
   "rosters": {
@@ -567,9 +567,9 @@
         "name": "Tee Higgins",
         "position": "WR",
         "nflTeam": "CIN",
-        "lineupSlot": "WR",
-        "lineupSlotId": 4,
-        "injuryStatus": "QUESTIONABLE"
+        "lineupSlot": "IR",
+        "lineupSlotId": 21,
+        "injuryStatus": "OUT"
       },
       {
         "playerId": 4430027,
@@ -662,19 +662,28 @@
         "injuryStatus": "ACTIVE"
       },
       {
-        "playerId": 4723820,
-        "name": "Omar Cooper Jr.",
-        "position": "WR",
-        "nflTeam": "NYJ",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
-        "injuryStatus": "OUT"
-      },
-      {
         "playerId": -16004,
         "name": "Bengals D/ST",
         "position": "D/ST",
         "nflTeam": "CIN",
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
+        "injuryStatus": "ACTIVE"
+      },
+      {
+        "playerId": 4869645,
+        "name": "Caleb Douglas",
+        "position": "WR",
+        "nflTeam": "MIA",
+        "lineupSlot": "WR",
+        "lineupSlotId": 4,
+        "injuryStatus": "ACTIVE"
+      },
+      {
+        "playerId": 4432773,
+        "name": "Brian Thomas Jr.",
+        "position": "WR",
+        "nflTeam": "JAX",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
@@ -859,8 +868,8 @@
         "name": "Brock Bowers",
         "position": "TE",
         "nflTeam": "LV",
-        "lineupSlot": "TE",
-        "lineupSlotId": 6,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "QUESTIONABLE"
       },
       {
@@ -877,18 +886,9 @@
         "name": "Ladd McConkey",
         "position": "WR",
         "nflTeam": "LAC",
-        "lineupSlot": "WR",
-        "lineupSlotId": 4,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
-      },
-      {
-        "playerId": 4431452,
-        "name": "Drake Maye",
-        "position": "QB",
-        "nflTeam": "NE",
-        "lineupSlot": "IR",
-        "lineupSlotId": 21,
-        "injuryStatus": "OUT"
       },
       {
         "playerId": 4569987,
@@ -927,15 +927,6 @@
         "injuryStatus": "ACTIVE"
       },
       {
-        "playerId": 4360635,
-        "name": "Chig Okonkwo",
-        "position": "TE",
-        "nflTeam": "WAS",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
-        "injuryStatus": "ACTIVE"
-      },
-      {
         "playerId": 4880281,
         "name": "Jordyn Tyson",
         "position": "WR",
@@ -963,21 +954,12 @@
         "injuryStatus": "ACTIVE"
       },
       {
-        "playerId": 4575131,
-        "name": "Jacory Croskey-Merritt",
-        "position": "RB",
-        "nflTeam": "WAS",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
-        "injuryStatus": "ACTIVE"
-      },
-      {
         "playerId": 5081432,
         "name": "Antonio Williams",
         "position": "WR",
         "nflTeam": "WAS",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
+        "lineupSlot": "WR",
+        "lineupSlotId": 4,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -987,6 +969,24 @@
         "nflTeam": "CLE",
         "lineupSlot": "D/ST",
         "lineupSlotId": 16,
+        "injuryStatus": "ACTIVE"
+      },
+      {
+        "playerId": 3116164,
+        "name": "Mike Gesicki",
+        "position": "TE",
+        "nflTeam": "CIN",
+        "lineupSlot": "TE",
+        "lineupSlotId": 6,
+        "injuryStatus": "ACTIVE"
+      },
+      {
+        "playerId": 4362619,
+        "name": "Chris Rodriguez Jr.",
+        "position": "RB",
+        "nflTeam": "JAX",
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
       }
     ],
