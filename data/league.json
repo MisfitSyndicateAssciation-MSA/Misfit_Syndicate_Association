@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 12,
-  "updatedAt": "2026-11-28T21:24:29.608561+00:00",
+  "updatedAt": "2026-11-29T02:28:28.989637+00:00",
   "standings": [
     {
       "rank": 1,
@@ -202,7 +202,7 @@
       "awayScore": 3.9,
       "homeScore": 38.9,
       "awayProjection": 109.29,
-      "homeProjection": 153.44
+      "homeProjection": 153.46
     },
     {
       "week": 12,
@@ -210,8 +210,8 @@
       "homeTeamId": 9,
       "awayScore": 35.5,
       "homeScore": 27.1,
-      "awayProjection": 113.48,
-      "homeProjection": 124.87
+      "awayProjection": 113.62,
+      "homeProjection": 124.88
     },
     {
       "week": 12,
@@ -219,8 +219,8 @@
       "homeTeamId": 8,
       "awayScore": 37.7,
       "homeScore": 32.4,
-      "awayProjection": 83.95,
-      "homeProjection": 108.69
+      "awayProjection": 83.93,
+      "homeProjection": 108.7
     },
     {
       "week": 12,
@@ -650,7 +650,7 @@
         "nflTeam": "DEN",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "SUSPENSION"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": 4635008,
