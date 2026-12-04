@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 13,
-  "updatedAt": "2026-12-04T08:13:39.948266+00:00",
+  "updatedAt": "2026-12-04T17:05:27.889404+00:00",
   "standings": [
     {
       "rank": 1,
@@ -72,7 +72,7 @@
       "pointsAgainst": 1612.0,
       "streakType": "LOSS",
       "streakLength": 1,
-      "playoffPct": 91.2,
+      "playoffPct": 92.4,
       "playoffSeed": 4,
       "waiverRank": 5
     },
@@ -90,7 +90,7 @@
       "pointsAgainst": 1424.9,
       "streakType": "LOSS",
       "streakLength": 1,
-      "playoffPct": 95.1,
+      "playoffPct": 94.4,
       "playoffSeed": 5,
       "waiverRank": 9
     },
@@ -108,7 +108,7 @@
       "pointsAgainst": 1379.2,
       "streakType": "LOSS",
       "streakLength": 1,
-      "playoffPct": 61.4,
+      "playoffPct": 57.6,
       "playoffSeed": 6,
       "waiverRank": 4
     },
@@ -126,7 +126,7 @@
       "pointsAgainst": 1529.9,
       "streakType": "WIN",
       "streakLength": 1,
-      "playoffPct": 36.6,
+      "playoffPct": 40.4,
       "playoffSeed": 7,
       "waiverRank": 3
     },
@@ -144,7 +144,7 @@
       "pointsAgainst": 1454.2,
       "streakType": "WIN",
       "streakLength": 1,
-      "playoffPct": 15.4,
+      "playoffPct": 15.1,
       "playoffSeed": 8,
       "waiverRank": 10
     },
@@ -1812,7 +1812,7 @@
         "wins": 7,
         "losses": 5,
         "ties": 0,
-        "playoffPct": 91.2
+        "playoffPct": 92.4
       },
       {
         "seed": 5,
@@ -1823,7 +1823,7 @@
         "wins": 7,
         "losses": 5,
         "ties": 0,
-        "playoffPct": 95.1
+        "playoffPct": 94.4
       },
       {
         "seed": 6,
@@ -1834,7 +1834,7 @@
         "wins": 6,
         "losses": 6,
         "ties": 0,
-        "playoffPct": 61.4
+        "playoffPct": 57.6
       }
     ],
     "basementField": [
@@ -1847,7 +1847,7 @@
         "wins": 5,
         "losses": 7,
         "ties": 0,
-        "playoffPct": 36.6
+        "playoffPct": 40.4
       },
       {
         "seed": 8,
@@ -1858,7 +1858,7 @@
         "wins": 5,
         "losses": 7,
         "ties": 0,
-        "playoffPct": 15.4
+        "playoffPct": 15.1
       },
       {
         "seed": 9,
