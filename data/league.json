@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 13,
-  "updatedAt": "2026-12-03T12:52:11.099825+00:00",
+  "updatedAt": "2026-12-04T08:13:39.948266+00:00",
   "standings": [
     {
       "rank": 1,
@@ -193,16 +193,16 @@
       "awayScore": 0.0,
       "homeScore": 0.0,
       "awayProjection": 143.25,
-      "homeProjection": 123.23
+      "homeProjection": 123.24
     },
     {
       "week": 13,
       "awayTeamId": 9,
       "homeTeamId": 4,
-      "awayScore": 0.0,
+      "awayScore": 19.0,
       "homeScore": 0.0,
-      "awayProjection": 121.91,
-      "homeProjection": 106.86
+      "awayProjection": 122.43,
+      "homeProjection": 122.69
     },
     {
       "week": 13,
@@ -211,7 +211,7 @@
       "awayScore": 0.0,
       "homeScore": 0.0,
       "awayProjection": 121.84,
-      "homeProjection": 125.68
+      "homeProjection": 131.27
     },
     {
       "week": 13,
@@ -219,17 +219,17 @@
       "homeTeamId": 5,
       "awayScore": 0.0,
       "homeScore": 0.0,
-      "awayProjection": 99.53,
+      "awayProjection": 99.54,
       "homeProjection": 83.51
     },
     {
       "week": 13,
       "awayTeamId": 1,
       "homeTeamId": 10,
-      "awayScore": 0.0,
+      "awayScore": 13.0,
       "homeScore": 0.0,
-      "awayProjection": 126.51,
-      "homeProjection": 85.94
+      "awayProjection": 124.13,
+      "homeProjection": 86.03
     }
   ],
   "rosters": {
@@ -277,7 +277,7 @@
         "nflTeam": "CIN",
         "lineupSlot": "QB",
         "lineupSlotId": 0,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": -16014,
@@ -403,8 +403,8 @@
         "name": "Rashee Rice",
         "position": "WR",
         "nflTeam": "KC",
-        "lineupSlot": "FLEX",
-        "lineupSlotId": 23,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -421,8 +421,8 @@
         "name": "Travis Etienne Jr.",
         "position": "RB",
         "nflTeam": "NO",
-        "lineupSlot": "RB",
-        "lineupSlotId": 2,
+        "lineupSlot": "FLEX",
+        "lineupSlotId": 23,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -450,7 +450,7 @@
         "nflTeam": "PIT",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 3121023,
@@ -529,8 +529,8 @@
         "name": "Zach Charbonnet",
         "position": "RB",
         "nflTeam": "SEA",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
+        "lineupSlot": "RB",
+        "lineupSlotId": 2,
         "injuryStatus": "ACTIVE"
       }
     ],
@@ -542,7 +542,7 @@
         "nflTeam": "BUF",
         "lineupSlot": "RB",
         "lineupSlotId": 2,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 4595348,
@@ -558,8 +558,8 @@
         "name": "Breece Hall",
         "position": "RB",
         "nflTeam": "NYJ",
-        "lineupSlot": "RB",
-        "lineupSlotId": 2,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -585,8 +585,8 @@
         "name": "Christian Watson",
         "position": "WR",
         "nflTeam": "GB",
-        "lineupSlot": "FLEX",
-        "lineupSlotId": 23,
+        "lineupSlot": "WR",
+        "lineupSlotId": 4,
         "injuryStatus": "QUESTIONABLE"
       },
       {
@@ -594,8 +594,8 @@
         "name": "Dalton Kincaid",
         "position": "TE",
         "nflTeam": "BUF",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
+        "lineupSlot": "FLEX",
+        "lineupSlotId": 23,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -603,8 +603,8 @@
         "name": "Jared Goff",
         "position": "QB",
         "nflTeam": "DET",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
+        "lineupSlot": "QB",
+        "lineupSlotId": 0,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -639,24 +639,6 @@
         "name": "C.J. Stroud",
         "position": "QB",
         "nflTeam": "HOU",
-        "lineupSlot": "QB",
-        "lineupSlotId": 0,
-        "injuryStatus": "ACTIVE"
-      },
-      {
-        "playerId": 4241985,
-        "name": "J.K. Dobbins",
-        "position": "RB",
-        "nflTeam": "FA",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
-        "injuryStatus": "ACTIVE"
-      },
-      {
-        "playerId": 4635008,
-        "name": "Keon Coleman",
-        "position": "WR",
-        "nflTeam": "BUF",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
@@ -675,8 +657,8 @@
         "name": "Caleb Douglas",
         "position": "WR",
         "nflTeam": "MIA",
-        "lineupSlot": "WR",
-        "lineupSlotId": 4,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -687,6 +669,24 @@
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
+      },
+      {
+        "playerId": 4373626,
+        "name": "Tyler Allgeier",
+        "position": "RB",
+        "nflTeam": "ARI",
+        "lineupSlot": "RB",
+        "lineupSlotId": 2,
+        "injuryStatus": "ACTIVE"
+      },
+      {
+        "playerId": 4429205,
+        "name": "Jordan Addison",
+        "position": "WR",
+        "nflTeam": "MIN",
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
+        "injuryStatus": "QUESTIONABLE"
       }
     ],
     "5": [
@@ -751,7 +751,7 @@
         "nflTeam": "LAR",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 4569173,
@@ -796,7 +796,7 @@
         "nflTeam": "KC",
         "lineupSlot": "K",
         "lineupSlotId": 17,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "OUT"
       },
       {
         "playerId": -16016,
@@ -832,7 +832,7 @@
         "nflTeam": "PIT",
         "lineupSlot": "IR",
         "lineupSlotId": 21,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 4683062,
@@ -1097,7 +1097,7 @@
         "nflTeam": "MIA",
         "lineupSlot": "RB",
         "lineupSlotId": 2,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": 4567750,
@@ -1255,15 +1255,6 @@
         "injuryStatus": "ACTIVE"
       },
       {
-        "playerId": 4832800,
-        "name": "Denzel Boston",
-        "position": "WR",
-        "nflTeam": "CLE",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
-      },
-      {
         "playerId": 4832955,
         "name": "Emmett Johnson",
         "position": "RB",
@@ -1297,6 +1288,15 @@
         "nflTeam": "SEA",
         "lineupSlot": "K",
         "lineupSlotId": 17,
+        "injuryStatus": "ACTIVE"
+      },
+      {
+        "playerId": 4373678,
+        "name": "Khalil Shakir",
+        "position": "WR",
+        "nflTeam": "BUF",
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
       }
     ],
@@ -1353,7 +1353,7 @@
         "nflTeam": "SEA",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 3128429,
