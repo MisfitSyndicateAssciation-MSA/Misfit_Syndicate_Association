@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 13,
-  "updatedAt": "2026-12-04T23:52:21.134686+00:00",
+  "updatedAt": "2026-12-05T05:41:14.995407+00:00",
   "standings": [
     {
       "rank": 1,
@@ -193,7 +193,7 @@
       "awayScore": 0.0,
       "homeScore": 0.0,
       "awayProjection": 142.76,
-      "homeProjection": 124.36
+      "homeProjection": 121.07
     },
     {
       "week": 13,
@@ -895,8 +895,8 @@
         "name": "Jaylen Warren",
         "position": "RB",
         "nflTeam": "PIT",
-        "lineupSlot": "RB",
-        "lineupSlotId": 2,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -940,8 +940,8 @@
         "name": "Chris Rodriguez Jr.",
         "position": "RB",
         "nflTeam": "JAX",
-        "lineupSlot": "FLEX",
-        "lineupSlotId": 23,
+        "lineupSlot": "RB",
+        "lineupSlotId": 2,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -958,8 +958,8 @@
         "name": "Josh Cameron",
         "position": "WR",
         "nflTeam": "JAX",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
+        "lineupSlot": "FLEX",
+        "lineupSlotId": 23,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -1216,7 +1216,7 @@
         "nflTeam": "SF",
         "lineupSlot": "QB",
         "lineupSlotId": 0,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": -16023,
@@ -1273,15 +1273,6 @@
         "injuryStatus": "ACTIVE"
       },
       {
-        "playerId": -16019,
-        "name": "Giants D/ST",
-        "position": "D/ST",
-        "nflTeam": "NYG",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
-        "injuryStatus": "ACTIVE"
-      },
-      {
         "playerId": 2473037,
         "name": "Jason Myers",
         "position": "K",
@@ -1295,6 +1286,15 @@
         "name": "Khalil Shakir",
         "position": "WR",
         "nflTeam": "BUF",
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
+        "injuryStatus": "ACTIVE"
+      },
+      {
+        "playerId": -16009,
+        "name": "Packers D/ST",
+        "position": "D/ST",
+        "nflTeam": "GB",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
