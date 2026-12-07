@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 13,
-  "updatedAt": "2026-12-07T01:50:59.877086+00:00",
+  "updatedAt": "2026-12-07T10:45:41.178698+00:00",
   "standings": [
     {
       "rank": 1,
@@ -72,7 +72,7 @@
       "pointsAgainst": 1612.0,
       "streakType": "LOSS",
       "streakLength": 1,
-      "playoffPct": 92.4,
+      "playoffPct": 92.2,
       "playoffSeed": 4,
       "waiverRank": 5
     },
@@ -90,7 +90,7 @@
       "pointsAgainst": 1424.9,
       "streakType": "LOSS",
       "streakLength": 1,
-      "playoffPct": 94.8,
+      "playoffPct": 94.5,
       "playoffSeed": 5,
       "waiverRank": 9
     },
@@ -108,7 +108,7 @@
       "pointsAgainst": 1379.2,
       "streakType": "LOSS",
       "streakLength": 1,
-      "playoffPct": 58.3,
+      "playoffPct": 61.2,
       "playoffSeed": 6,
       "waiverRank": 4
     },
@@ -126,7 +126,7 @@
       "pointsAgainst": 1529.9,
       "streakType": "WIN",
       "streakLength": 1,
-      "playoffPct": 38.8,
+      "playoffPct": 35.5,
       "playoffSeed": 7,
       "waiverRank": 3
     },
@@ -144,7 +144,7 @@
       "pointsAgainst": 1454.2,
       "streakType": "WIN",
       "streakLength": 1,
-      "playoffPct": 15.6,
+      "playoffPct": 16.0,
       "playoffSeed": 8,
       "waiverRank": 10
     },
@@ -162,7 +162,7 @@
       "pointsAgainst": 1411.7,
       "streakType": "LOSS",
       "streakLength": 5,
-      "playoffPct": 0.2,
+      "playoffPct": 0.6,
       "playoffSeed": 9,
       "waiverRank": 2
     },
@@ -209,27 +209,27 @@
       "awayTeamId": 8,
       "homeTeamId": 3,
       "awayScore": 139.2,
-      "homeScore": 119.3,
+      "homeScore": 122.3,
       "awayProjection": 139.2,
-      "homeProjection": 141.9
+      "homeProjection": 138.48
     },
     {
       "week": 13,
       "awayTeamId": 11,
       "homeTeamId": 5,
-      "awayScore": 81.6,
+      "awayScore": 83.6,
       "homeScore": 64.1,
-      "awayProjection": 85.35,
+      "awayProjection": 83.6,
       "homeProjection": 89.04
     },
     {
       "week": 13,
       "awayTeamId": 1,
       "homeTeamId": 10,
-      "awayScore": 80.3,
-      "homeScore": 80.7,
-      "awayProjection": 105.29,
-      "homeProjection": 121.88
+      "awayScore": 84.8,
+      "homeScore": 87.7,
+      "awayProjection": 99.69,
+      "homeProjection": 122.39
     }
   ],
   "rosters": {
@@ -1407,7 +1407,7 @@
         "nflTeam": "PIT",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 4575131,
@@ -1812,7 +1812,7 @@
         "wins": 7,
         "losses": 5,
         "ties": 0,
-        "playoffPct": 92.4
+        "playoffPct": 92.2
       },
       {
         "seed": 5,
@@ -1823,7 +1823,7 @@
         "wins": 7,
         "losses": 5,
         "ties": 0,
-        "playoffPct": 94.8
+        "playoffPct": 94.5
       },
       {
         "seed": 6,
@@ -1834,7 +1834,7 @@
         "wins": 6,
         "losses": 6,
         "ties": 0,
-        "playoffPct": 58.3
+        "playoffPct": 61.2
       }
     ],
     "basementField": [
@@ -1847,7 +1847,7 @@
         "wins": 5,
         "losses": 7,
         "ties": 0,
-        "playoffPct": 38.8
+        "playoffPct": 35.5
       },
       {
         "seed": 8,
@@ -1858,7 +1858,7 @@
         "wins": 5,
         "losses": 7,
         "ties": 0,
-        "playoffPct": 15.6
+        "playoffPct": 16.0
       },
       {
         "seed": 9,
@@ -1869,7 +1869,7 @@
         "wins": 4,
         "losses": 8,
         "ties": 0,
-        "playoffPct": 0.2
+        "playoffPct": 0.6
       },
       {
         "seed": 10,
