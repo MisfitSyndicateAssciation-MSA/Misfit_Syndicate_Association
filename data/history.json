@@ -1,7 +1,7 @@
 {
   "leagueId": 398889101,
   "season": 2026,
-  "completedThroughWeek": 12,
+  "completedThroughWeek": 13,
   "weeks": [
     {
       "week": 1,
@@ -3367,6 +3367,288 @@
           "streakType": "LOSS",
           "streakLength": 5,
           "powerScore": 15.7,
+          "formulaMode": "historicalBackfill"
+        }
+      ]
+    },
+    {
+      "week": 13,
+      "matchups": [
+        {
+          "awayTeamId": 12,
+          "awayTeamName": "Ladiboyz",
+          "awayScore": 125.6,
+          "homeTeamId": 6,
+          "homeTeamName": "Double Dookie Dawgs",
+          "homeScore": 94.5,
+          "winnerTeamId": 12,
+          "loserTeamId": 6,
+          "margin": 31.1
+        },
+        {
+          "awayTeamId": 9,
+          "awayTeamName": "Apukalypse Now, Skattebo Later",
+          "awayScore": 152.1,
+          "homeTeamId": 4,
+          "homeTeamName": "Nabershood Cookout",
+          "homeScore": 105.5,
+          "winnerTeamId": 9,
+          "loserTeamId": 4,
+          "margin": 46.6
+        },
+        {
+          "awayTeamId": 8,
+          "awayTeamName": "Big Pickens Energy",
+          "awayScore": 139.2,
+          "homeTeamId": 3,
+          "homeTeamName": "Team Ramrod",
+          "homeScore": 149.8,
+          "winnerTeamId": 3,
+          "loserTeamId": 8,
+          "margin": 10.6
+        },
+        {
+          "awayTeamId": 11,
+          "awayTeamName": "Red Zone Redbirds",
+          "awayScore": 83.6,
+          "homeTeamId": 5,
+          "homeTeamName": "Pitts Creek",
+          "homeScore": 69.3,
+          "winnerTeamId": 11,
+          "loserTeamId": 5,
+          "margin": 14.3
+        },
+        {
+          "awayTeamId": 1,
+          "awayTeamName": "Big Papi Queso",
+          "awayScore": 90.1,
+          "homeTeamId": 10,
+          "homeTeamName": "Db.EAtERs",
+          "homeScore": 141.2,
+          "winnerTeamId": 10,
+          "loserTeamId": 1,
+          "margin": 51.1
+        }
+      ],
+      "highestScore": {
+        "teamId": 9,
+        "teamName": "Apukalypse Now, Skattebo Later",
+        "score": 152.1
+      },
+      "lowestScore": {
+        "teamId": 5,
+        "teamName": "Pitts Creek",
+        "score": 69.3
+      },
+      "closestGame": {
+        "awayTeamId": 8,
+        "awayTeamName": "Big Pickens Energy",
+        "homeTeamId": 3,
+        "homeTeamName": "Team Ramrod",
+        "awayScore": 139.2,
+        "homeScore": 149.8,
+        "margin": 10.6
+      },
+      "biggestBlowout": {
+        "awayTeamId": 1,
+        "awayTeamName": "Big Papi Queso",
+        "homeTeamId": 10,
+        "homeTeamName": "Db.EAtERs",
+        "awayScore": 90.1,
+        "homeScore": 141.2,
+        "margin": 51.1
+      },
+      "awards": {
+        "kingOfTheWeek": {
+          "teamId": 9,
+          "teamName": "Apukalypse Now, Skattebo Later",
+          "score": 152.1
+        },
+        "frozenMisfit": {
+          "teamId": 5,
+          "teamName": "Pitts Creek",
+          "score": 69.3
+        },
+        "theExecution": {
+          "teamId": 10,
+          "teamName": "Db.EAtERs",
+          "opponentId": 1,
+          "opponentName": "Big Papi Queso",
+          "margin": 51.1
+        },
+        "photoFinish": {
+          "winnerTeamId": 3,
+          "winnerTeamName": "Team Ramrod",
+          "loserTeamId": 8,
+          "loserTeamName": "Big Pickens Energy",
+          "margin": 10.6
+        },
+        "shouldHaveStayedHome": {
+          "teamId": 1,
+          "teamName": "Big Papi Queso",
+          "opponentId": 10,
+          "opponentName": "Db.EAtERs",
+          "margin": 51.1
+        },
+        "giantKiller": {
+          "teamId": 10,
+          "teamName": "Db.EAtERs",
+          "opponentId": 1,
+          "opponentName": "Big Papi Queso",
+          "enteringRank": 9,
+          "opponentEnteringRank": 3,
+          "rankGap": 6,
+          "margin": 51.1
+        },
+        "stockRising": {
+          "teamId": 3,
+          "teamName": "Team Ramrod",
+          "score": 149.8,
+          "previousAverage": 86.1,
+          "improvement": 63.7,
+          "weeksCompared": 2
+        },
+        "benchwarmerOfTheWeek": {
+          "teamId": 6,
+          "teamName": "Double Dookie Dawgs",
+          "playerId": 4688380,
+          "playerName": "Cam Ward",
+          "position": "QB",
+          "nflTeam": "TEN",
+          "points": 34.7,
+          "lineupSlotId": 20,
+          "lineupSlot": "Bench"
+        }
+      },
+      "powerRankings": [
+        {
+          "rank": 1,
+          "teamId": 12,
+          "teamName": "Ladiboyz",
+          "wins": 10,
+          "losses": 3,
+          "ties": 0,
+          "pointsFor": 1870.5,
+          "streakType": "WIN",
+          "streakLength": 8,
+          "powerScore": 89.1,
+          "formulaMode": "historicalBackfill"
+        },
+        {
+          "rank": 2,
+          "teamId": 9,
+          "teamName": "Apukalypse Now, Skattebo Later",
+          "wins": 9,
+          "losses": 4,
+          "ties": 0,
+          "pointsFor": 1805.4,
+          "streakType": "WIN",
+          "streakLength": 1,
+          "powerScore": 75.2,
+          "formulaMode": "historicalBackfill"
+        },
+        {
+          "rank": 3,
+          "teamId": 1,
+          "teamName": "Big Papi Queso",
+          "wins": 8,
+          "losses": 5,
+          "ties": 0,
+          "pointsFor": 1638.9,
+          "streakType": "LOSS",
+          "streakLength": 1,
+          "powerScore": 54.8,
+          "formulaMode": "historicalBackfill"
+        },
+        {
+          "rank": 4,
+          "teamId": 4,
+          "teamName": "Nabershood Cookout",
+          "wins": 7,
+          "losses": 6,
+          "ties": 0,
+          "pointsFor": 1640.4,
+          "streakType": "LOSS",
+          "streakLength": 2,
+          "powerScore": 50.1,
+          "formulaMode": "historicalBackfill"
+        },
+        {
+          "rank": 5,
+          "teamId": 6,
+          "teamName": "Double Dookie Dawgs",
+          "wins": 7,
+          "losses": 6,
+          "ties": 0,
+          "pointsFor": 1624.4,
+          "streakType": "LOSS",
+          "streakLength": 2,
+          "powerScore": 48.8,
+          "formulaMode": "historicalBackfill"
+        },
+        {
+          "rank": 6,
+          "teamId": 11,
+          "teamName": "Red Zone Redbirds",
+          "wins": 7,
+          "losses": 6,
+          "ties": 0,
+          "pointsFor": 1499.5,
+          "streakType": "WIN",
+          "streakLength": 1,
+          "powerScore": 41.5,
+          "formulaMode": "historicalBackfill"
+        },
+        {
+          "rank": 7,
+          "teamId": 5,
+          "teamName": "Pitts Creek",
+          "wins": 5,
+          "losses": 8,
+          "ties": 0,
+          "pointsFor": 1576.2,
+          "streakType": "LOSS",
+          "streakLength": 1,
+          "powerScore": 38.5,
+          "formulaMode": "historicalBackfill"
+        },
+        {
+          "rank": 8,
+          "teamId": 3,
+          "teamName": "Team Ramrod",
+          "wins": 6,
+          "losses": 7,
+          "ties": 0,
+          "pointsFor": 1446.3,
+          "streakType": "WIN",
+          "streakLength": 2,
+          "powerScore": 34.4,
+          "formulaMode": "historicalBackfill"
+        },
+        {
+          "rank": 9,
+          "teamId": 10,
+          "teamName": "Db.EAtERs",
+          "wins": 5,
+          "losses": 8,
+          "ties": 0,
+          "pointsFor": 1394.6,
+          "streakType": "WIN",
+          "streakLength": 1,
+          "powerScore": 25.2,
+          "formulaMode": "historicalBackfill"
+        },
+        {
+          "rank": 10,
+          "teamId": 8,
+          "teamName": "Big Pickens Energy",
+          "wins": 1,
+          "losses": 12,
+          "ties": 0,
+          "pointsFor": 1511.0,
+          "streakType": "LOSS",
+          "streakLength": 1,
+          "powerScore": 18.4,
           "formulaMode": "historicalBackfill"
         }
       ]

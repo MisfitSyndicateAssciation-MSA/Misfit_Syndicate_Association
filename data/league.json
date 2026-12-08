@@ -1,8 +1,8 @@
 {
   "leagueId": 398889101,
   "season": 2026,
-  "currentWeek": 13,
-  "updatedAt": "2026-12-08T00:05:02.922895+00:00",
+  "currentWeek": 14,
+  "updatedAt": "2026-12-08T10:52:03.013618+00:00",
   "standings": [
     {
       "rank": 1,
@@ -11,16 +11,16 @@
       "abbrev": "LDB",
       "owner": "Steven Fisher",
       "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/a1e45db0-a50a-11f1-bc05-dd37ff031f6c",
-      "wins": 9,
+      "wins": 10,
       "losses": 3,
       "ties": 0,
-      "pointsFor": 1744.9,
-      "pointsAgainst": 1404.3,
+      "pointsFor": 1870.5,
+      "pointsAgainst": 1498.8,
       "streakType": "WIN",
-      "streakLength": 7,
+      "streakLength": 8,
       "playoffPct": 100.0,
       "playoffSeed": 1,
-      "waiverRank": 7
+      "waiverRank": 10
     },
     {
       "rank": 2,
@@ -29,16 +29,16 @@
       "abbrev": "ANSL",
       "owner": "Dion Will",
       "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/16464720-9e9b-11f1-bf02-4fad1e4a2328",
-      "wins": 8,
+      "wins": 9,
       "losses": 4,
       "ties": 0,
-      "pointsFor": 1653.3,
-      "pointsAgainst": 1477.3,
-      "streakType": "LOSS",
-      "streakLength": 2,
+      "pointsFor": 1805.4,
+      "pointsAgainst": 1582.8,
+      "streakType": "WIN",
+      "streakLength": 1,
       "playoffPct": 100.0,
       "playoffSeed": 2,
-      "waiverRank": 6
+      "waiverRank": 9
     },
     {
       "rank": 3,
@@ -48,12 +48,12 @@
       "owner": "Steve Perez",
       "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/06be24f0-945d-11f1-a52e-2f1b19f5c061",
       "wins": 8,
-      "losses": 4,
+      "losses": 5,
       "ties": 0,
-      "pointsFor": 1548.8,
-      "pointsAgainst": 1451.1,
-      "streakType": "WIN",
-      "streakLength": 4,
+      "pointsFor": 1638.9,
+      "pointsAgainst": 1592.3,
+      "streakType": "LOSS",
+      "streakLength": 1,
       "playoffPct": 100.0,
       "playoffSeed": 3,
       "waiverRank": 8
@@ -66,15 +66,15 @@
       "owner": "Colin Brazee",
       "logo": "https://g.espncdn.com/lm-static/ffl/images/default_logos/12.svg",
       "wins": 7,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
-      "pointsFor": 1534.9,
-      "pointsAgainst": 1612.0,
+      "pointsFor": 1640.4,
+      "pointsAgainst": 1764.1,
       "streakType": "LOSS",
-      "streakLength": 1,
-      "playoffPct": 92.2,
+      "streakLength": 2,
+      "playoffPct": 99.3,
       "playoffSeed": 4,
-      "waiverRank": 5
+      "waiverRank": 7
     },
     {
       "rank": 5,
@@ -84,15 +84,15 @@
       "owner": "Sai Kappagantula",
       "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/2374ab50-b0af-11f1-8384-b729bc54b1a7",
       "wins": 7,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
-      "pointsFor": 1529.9,
-      "pointsAgainst": 1424.9,
+      "pointsFor": 1624.4,
+      "pointsAgainst": 1550.5,
       "streakType": "LOSS",
-      "streakLength": 1,
-      "playoffPct": 94.5,
+      "streakLength": 2,
+      "playoffPct": 99.5,
       "playoffSeed": 5,
-      "waiverRank": 9
+      "waiverRank": 6
     },
     {
       "rank": 6,
@@ -101,52 +101,52 @@
       "abbrev": "RZR",
       "owner": "Juan Loredo",
       "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/fd6984d0-9dad-11f1-ac91-bfb4f119dcb9",
-      "wins": 6,
+      "wins": 7,
       "losses": 6,
       "ties": 0,
-      "pointsFor": 1415.9,
-      "pointsAgainst": 1379.2,
-      "streakType": "LOSS",
+      "pointsFor": 1499.5,
+      "pointsAgainst": 1448.5,
+      "streakType": "WIN",
       "streakLength": 1,
-      "playoffPct": 61.2,
+      "playoffPct": 84.2,
       "playoffSeed": 6,
-      "waiverRank": 4
+      "waiverRank": 5
     },
     {
       "rank": 7,
+      "id": 3,
+      "name": "Team Ramrod",
+      "abbrev": "RR",
+      "owner": "Mark Torres",
+      "logo": "https://g.espncdn.com/lm-static/logo-packs/ffl/8bitHeros-JoeyEllis/8bit_football-02.svg",
+      "wins": 6,
+      "losses": 7,
+      "ties": 0,
+      "pointsFor": 1446.3,
+      "pointsAgainst": 1593.4,
+      "streakType": "WIN",
+      "streakLength": 2,
+      "playoffPct": 17.0,
+      "playoffSeed": 7,
+      "waiverRank": 4
+    },
+    {
+      "rank": 8,
       "id": 5,
       "name": "Pitts Creek",
       "abbrev": "PC",
       "owner": "Jeri Armijo",
       "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/377e3680-9457-11f1-b14d-954a95a4c3ad",
       "wins": 5,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
-      "pointsFor": 1506.9,
-      "pointsAgainst": 1529.9,
-      "streakType": "WIN",
+      "pointsFor": 1576.2,
+      "pointsAgainst": 1613.5,
+      "streakType": "LOSS",
       "streakLength": 1,
-      "playoffPct": 35.5,
-      "playoffSeed": 7,
-      "waiverRank": 3
-    },
-    {
-      "rank": 8,
-      "id": 3,
-      "name": "Team Ramrod",
-      "abbrev": "RR",
-      "owner": "Mark Torres",
-      "logo": "https://g.espncdn.com/lm-static/logo-packs/ffl/8bitHeros-JoeyEllis/8bit_football-02.svg",
-      "wins": 5,
-      "losses": 7,
-      "ties": 0,
-      "pointsFor": 1296.5,
-      "pointsAgainst": 1454.2,
-      "streakType": "WIN",
-      "streakLength": 1,
-      "playoffPct": 16.0,
+      "playoffPct": 0.0,
       "playoffSeed": 8,
-      "waiverRank": 10
+      "waiverRank": 3
     },
     {
       "rank": 9,
@@ -155,14 +155,14 @@
       "abbrev": "DBE",
       "owner": "AJ Jackson",
       "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/f39c9d90-99af-11f1-b6a6-d3f17ad2e960",
-      "wins": 4,
+      "wins": 5,
       "losses": 8,
       "ties": 0,
-      "pointsFor": 1253.4,
-      "pointsAgainst": 1411.7,
-      "streakType": "LOSS",
-      "streakLength": 5,
-      "playoffPct": 0.6,
+      "pointsFor": 1394.6,
+      "pointsAgainst": 1501.8,
+      "streakType": "WIN",
+      "streakLength": 1,
+      "playoffPct": 0.0,
       "playoffSeed": 9,
       "waiverRank": 2
     },
@@ -174,11 +174,11 @@
       "owner": "Adam Hadlock",
       "logo": "https://g.espncdn.com/lm-static/ffl/images/default_logos/16.svg",
       "wins": 1,
-      "losses": 11,
+      "losses": 12,
       "ties": 0,
-      "pointsFor": 1371.8,
-      "pointsAgainst": 1711.7,
-      "streakType": "WIN",
+      "pointsFor": 1511.0,
+      "pointsAgainst": 1861.5,
+      "streakType": "LOSS",
       "streakLength": 1,
       "playoffPct": 0.0,
       "playoffSeed": 10,
@@ -187,49 +187,49 @@
   ],
   "matchups": [
     {
-      "week": 13,
-      "awayTeamId": 12,
-      "homeTeamId": 6,
-      "awayScore": 109.5,
-      "homeScore": 86.9,
-      "awayProjection": 140.01,
-      "homeProjection": 101.94
-    },
-    {
-      "week": 13,
+      "week": 14,
       "awayTeamId": 9,
-      "homeTeamId": 4,
-      "awayScore": 139.1,
-      "homeScore": 105.5,
-      "awayProjection": 147.58,
-      "homeProjection": 105.5
+      "homeTeamId": 12,
+      "awayScore": 0.0,
+      "homeScore": 0.0,
+      "awayProjection": 123.26,
+      "homeProjection": 119.45
     },
     {
-      "week": 13,
-      "awayTeamId": 8,
-      "homeTeamId": 3,
-      "awayScore": 139.2,
-      "homeScore": 123.3,
-      "awayProjection": 139.2,
-      "homeProjection": 139.48
+      "week": 14,
+      "awayTeamId": 6,
+      "homeTeamId": 8,
+      "awayScore": 0.0,
+      "homeScore": 0.0,
+      "awayProjection": 109.29,
+      "homeProjection": 121.32
     },
     {
-      "week": 13,
-      "awayTeamId": 11,
-      "homeTeamId": 5,
-      "awayScore": 83.6,
-      "homeScore": 64.1,
-      "awayProjection": 83.6,
-      "homeProjection": 89.04
+      "week": 14,
+      "awayTeamId": 4,
+      "homeTeamId": 11,
+      "awayScore": 0.0,
+      "homeScore": 0.0,
+      "awayProjection": 108.5,
+      "homeProjection": 99.04
     },
     {
-      "week": 13,
-      "awayTeamId": 1,
+      "week": 14,
+      "awayTeamId": 3,
+      "homeTeamId": 1,
+      "awayScore": 0.0,
+      "homeScore": 0.0,
+      "awayProjection": 119.83,
+      "homeProjection": 107.1
+    },
+    {
+      "week": 14,
+      "awayTeamId": 5,
       "homeTeamId": 10,
-      "awayScore": 84.8,
-      "homeScore": 87.7,
-      "awayProjection": 99.69,
-      "homeProjection": 122.39
+      "awayScore": 0.0,
+      "homeScore": 0.0,
+      "awayProjection": 114.19,
+      "homeProjection": 84.9
     }
   ],
   "rosters": {
@@ -859,8 +859,8 @@
         "name": "Ashton Jeanty",
         "position": "RB",
         "nflTeam": "LV",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
+        "lineupSlot": "RB",
+        "lineupSlotId": 2,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -877,8 +877,8 @@
         "name": "Javonte Williams",
         "position": "RB",
         "nflTeam": "DAL",
-        "lineupSlot": "RB",
-        "lineupSlotId": 2,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -895,8 +895,8 @@
         "name": "Jaylen Warren",
         "position": "RB",
         "nflTeam": "PIT",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
+        "lineupSlot": "RB",
+        "lineupSlotId": 2,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -913,8 +913,8 @@
         "name": "Chiefs D/ST",
         "position": "D/ST",
         "nflTeam": "KC",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
+        "lineupSlot": "D/ST",
+        "lineupSlotId": 16,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -922,8 +922,8 @@
         "name": "Trevor Lawrence",
         "position": "QB",
         "nflTeam": "JAX",
-        "lineupSlot": "QB",
-        "lineupSlotId": 0,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -940,8 +940,8 @@
         "name": "Chris Rodriguez Jr.",
         "position": "RB",
         "nflTeam": "JAX",
-        "lineupSlot": "RB",
-        "lineupSlotId": 2,
+        "lineupSlot": "FLEX",
+        "lineupSlotId": 23,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -958,8 +958,8 @@
         "name": "Josh Cameron",
         "position": "WR",
         "nflTeam": "JAX",
-        "lineupSlot": "FLEX",
-        "lineupSlotId": 23,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -976,8 +976,8 @@
         "name": "Cam Ward",
         "position": "QB",
         "nflTeam": "TEN",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
+        "lineupSlot": "QB",
+        "lineupSlotId": 0,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -985,8 +985,8 @@
         "name": "Eagles D/ST",
         "position": "D/ST",
         "nflTeam": "PHI",
-        "lineupSlot": "D/ST",
-        "lineupSlotId": 16,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -1776,7 +1776,7 @@
         "name": "Ladiboyz",
         "owner": "Steven Fisher",
         "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/a1e45db0-a50a-11f1-bc05-dd37ff031f6c",
-        "wins": 9,
+        "wins": 10,
         "losses": 3,
         "ties": 0,
         "playoffPct": 100.0
@@ -1787,7 +1787,7 @@
         "name": "Apukalypse Now, Skattebo Later",
         "owner": "Dion Will",
         "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/16464720-9e9b-11f1-bf02-4fad1e4a2328",
-        "wins": 8,
+        "wins": 9,
         "losses": 4,
         "ties": 0,
         "playoffPct": 100.0
@@ -1799,7 +1799,7 @@
         "owner": "Steve Perez",
         "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/06be24f0-945d-11f1-a52e-2f1b19f5c061",
         "wins": 8,
-        "losses": 4,
+        "losses": 5,
         "ties": 0,
         "playoffPct": 100.0
       },
@@ -1810,9 +1810,9 @@
         "owner": "Colin Brazee",
         "logo": "https://g.espncdn.com/lm-static/ffl/images/default_logos/12.svg",
         "wins": 7,
-        "losses": 5,
+        "losses": 6,
         "ties": 0,
-        "playoffPct": 92.2
+        "playoffPct": 99.3
       },
       {
         "seed": 5,
@@ -1821,9 +1821,9 @@
         "owner": "Sai Kappagantula",
         "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/2374ab50-b0af-11f1-8384-b729bc54b1a7",
         "wins": 7,
-        "losses": 5,
+        "losses": 6,
         "ties": 0,
-        "playoffPct": 94.5
+        "playoffPct": 99.5
       },
       {
         "seed": 6,
@@ -1831,34 +1831,34 @@
         "name": "Red Zone Redbirds",
         "owner": "Juan Loredo",
         "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/fd6984d0-9dad-11f1-ac91-bfb4f119dcb9",
-        "wins": 6,
+        "wins": 7,
         "losses": 6,
         "ties": 0,
-        "playoffPct": 61.2
+        "playoffPct": 84.2
       }
     ],
     "basementField": [
       {
         "seed": 7,
+        "teamId": 3,
+        "name": "Team Ramrod",
+        "owner": "Mark Torres",
+        "logo": "https://g.espncdn.com/lm-static/logo-packs/ffl/8bitHeros-JoeyEllis/8bit_football-02.svg",
+        "wins": 6,
+        "losses": 7,
+        "ties": 0,
+        "playoffPct": 17.0
+      },
+      {
+        "seed": 8,
         "teamId": 5,
         "name": "Pitts Creek",
         "owner": "Jeri Armijo",
         "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/377e3680-9457-11f1-b14d-954a95a4c3ad",
         "wins": 5,
-        "losses": 7,
+        "losses": 8,
         "ties": 0,
-        "playoffPct": 35.5
-      },
-      {
-        "seed": 8,
-        "teamId": 3,
-        "name": "Team Ramrod",
-        "owner": "Mark Torres",
-        "logo": "https://g.espncdn.com/lm-static/logo-packs/ffl/8bitHeros-JoeyEllis/8bit_football-02.svg",
-        "wins": 5,
-        "losses": 7,
-        "ties": 0,
-        "playoffPct": 16.0
+        "playoffPct": 0.0
       },
       {
         "seed": 9,
@@ -1866,10 +1866,10 @@
         "name": "Db.EAtERs🦷",
         "owner": "AJ Jackson",
         "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/f39c9d90-99af-11f1-b6a6-d3f17ad2e960",
-        "wins": 4,
+        "wins": 5,
         "losses": 8,
         "ties": 0,
-        "playoffPct": 0.6
+        "playoffPct": 0.0
       },
       {
         "seed": 10,
@@ -1878,7 +1878,7 @@
         "owner": "Adam Hadlock",
         "logo": "https://g.espncdn.com/lm-static/ffl/images/default_logos/16.svg",
         "wins": 1,
-        "losses": 11,
+        "losses": 12,
         "ties": 0,
         "playoffPct": 0.0
       }
