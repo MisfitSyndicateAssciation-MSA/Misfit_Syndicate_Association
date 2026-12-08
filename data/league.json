@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 14,
-  "updatedAt": "2026-12-08T10:52:03.013618+00:00",
+  "updatedAt": "2026-12-08T22:10:37.529770+00:00",
   "standings": [
     {
       "rank": 1,
@@ -192,8 +192,8 @@
       "homeTeamId": 12,
       "awayScore": 0.0,
       "homeScore": 0.0,
-      "awayProjection": 123.26,
-      "homeProjection": 119.45
+      "awayProjection": 124.75,
+      "homeProjection": 119.46
     },
     {
       "week": 14,
@@ -201,8 +201,8 @@
       "homeTeamId": 8,
       "awayScore": 0.0,
       "homeScore": 0.0,
-      "awayProjection": 109.29,
-      "homeProjection": 121.32
+      "awayProjection": 121.82,
+      "homeProjection": 121.3
     },
     {
       "week": 14,
@@ -210,7 +210,7 @@
       "homeTeamId": 11,
       "awayScore": 0.0,
       "homeScore": 0.0,
-      "awayProjection": 108.5,
+      "awayProjection": 108.73,
       "homeProjection": 99.04
     },
     {
@@ -219,8 +219,8 @@
       "homeTeamId": 1,
       "awayScore": 0.0,
       "homeScore": 0.0,
-      "awayProjection": 119.83,
-      "homeProjection": 107.1
+      "awayProjection": 123.35,
+      "homeProjection": 126.47
     },
     {
       "week": 14,
@@ -228,8 +228,8 @@
       "homeTeamId": 10,
       "awayScore": 0.0,
       "homeScore": 0.0,
-      "awayProjection": 114.19,
-      "homeProjection": 84.9
+      "awayProjection": 111.92,
+      "homeProjection": 94.78
     }
   ],
   "rosters": {
@@ -239,8 +239,8 @@
         "name": "Jonathan Taylor",
         "position": "RB",
         "nflTeam": "IND",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
+        "lineupSlot": "RB",
+        "lineupSlotId": 2,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -266,8 +266,8 @@
         "name": "Rome Odunze",
         "position": "WR",
         "nflTeam": "CHI",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
+        "lineupSlot": "WR",
+        "lineupSlotId": 4,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -295,7 +295,7 @@
         "nflTeam": "SF",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "OUT"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 4572680,
@@ -311,8 +311,8 @@
         "name": "George Pickens",
         "position": "WR",
         "nflTeam": "DAL",
-        "lineupSlot": "WR",
-        "lineupSlotId": 4,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -338,8 +338,8 @@
         "name": "Blake Corum",
         "position": "RB",
         "nflTeam": "LAR",
-        "lineupSlot": "RB",
-        "lineupSlotId": 2,
+        "lineupSlot": "FLEX",
+        "lineupSlotId": 23,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -356,8 +356,8 @@
         "name": "Aaron Jones Sr.",
         "position": "RB",
         "nflTeam": "MIN",
-        "lineupSlot": "FLEX",
-        "lineupSlotId": 23,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -459,7 +459,7 @@
         "nflTeam": "PHI",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "OUT"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 4685720,
@@ -569,7 +569,7 @@
         "nflTeam": "CIN",
         "lineupSlot": "IR",
         "lineupSlotId": 21,
-        "injuryStatus": "OUT"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 4430027,
@@ -868,9 +868,9 @@
         "name": "Brock Bowers",
         "position": "TE",
         "nflTeam": "LV",
-        "lineupSlot": "IR",
-        "lineupSlotId": 21,
-        "injuryStatus": "OUT"
+        "lineupSlot": "TE",
+        "lineupSlotId": 6,
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 4361579,
@@ -940,8 +940,8 @@
         "name": "Chris Rodriguez Jr.",
         "position": "RB",
         "nflTeam": "JAX",
-        "lineupSlot": "FLEX",
-        "lineupSlotId": 23,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -949,8 +949,8 @@
         "name": "Chig Okonkwo",
         "position": "TE",
         "nflTeam": "WAS",
-        "lineupSlot": "TE",
-        "lineupSlotId": 6,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -958,15 +958,6 @@
         "name": "Josh Cameron",
         "position": "WR",
         "nflTeam": "JAX",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
-        "injuryStatus": "ACTIVE"
-      },
-      {
-        "playerId": 4685504,
-        "name": "Sam Roush",
-        "position": "TE",
-        "nflTeam": "CHI",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
@@ -981,21 +972,12 @@
         "injuryStatus": "ACTIVE"
       },
       {
-        "playerId": -16021,
-        "name": "Eagles D/ST",
-        "position": "D/ST",
-        "nflTeam": "PHI",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
-        "injuryStatus": "ACTIVE"
-      },
-      {
         "playerId": 4682648,
         "name": "Malachi Fields",
         "position": "WR",
         "nflTeam": "NYG",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
+        "lineupSlot": "FLEX",
+        "lineupSlotId": 23,
         "injuryStatus": "ACTIVE"
       }
     ],
@@ -1070,7 +1052,7 @@
         "nflTeam": "JAX",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "OUT"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 4882093,
@@ -1079,7 +1061,7 @@
         "nflTeam": "JAX",
         "lineupSlot": "IR",
         "lineupSlotId": 21,
-        "injuryStatus": "OUT"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 15847,
@@ -1189,7 +1171,7 @@
         "nflTeam": "NYG",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "OUT"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 4871023,
@@ -1306,8 +1288,8 @@
         "name": "CeeDee Lamb",
         "position": "WR",
         "nflTeam": "DAL",
-        "lineupSlot": "WR",
-        "lineupSlotId": 4,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -1369,8 +1351,8 @@
         "name": "Spencer Shrader",
         "position": "K",
         "nflTeam": "IND",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
+        "lineupSlot": "K",
+        "lineupSlotId": 17,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -1423,8 +1405,8 @@
         "name": "Keenan Allen",
         "position": "WR",
         "nflTeam": "SF",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
+        "lineupSlot": "WR",
+        "lineupSlotId": 4,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -1432,8 +1414,8 @@
         "name": "Chris Boswell",
         "position": "K",
         "nflTeam": "PIT",
-        "lineupSlot": "K",
-        "lineupSlotId": 17,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -1553,7 +1535,7 @@
         "nflTeam": "JAX",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "OUT"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 4428718,
