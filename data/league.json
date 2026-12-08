@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 13,
-  "updatedAt": "2026-12-07T10:45:41.178698+00:00",
+  "updatedAt": "2026-12-08T00:05:02.922895+00:00",
   "standings": [
     {
       "rank": 1,
@@ -209,9 +209,9 @@
       "awayTeamId": 8,
       "homeTeamId": 3,
       "awayScore": 139.2,
-      "homeScore": 122.3,
+      "homeScore": 123.3,
       "awayProjection": 139.2,
-      "homeProjection": 138.48
+      "homeProjection": 139.48
     },
     {
       "week": 13,
@@ -677,7 +677,7 @@
         "nflTeam": "MIN",
         "lineupSlot": "FLEX",
         "lineupSlotId": 23,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 4361432,
@@ -796,7 +796,7 @@
         "nflTeam": "KC",
         "lineupSlot": "K",
         "lineupSlotId": 17,
-        "injuryStatus": "OUT"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": -16016,
@@ -1097,7 +1097,7 @@
         "nflTeam": "MIA",
         "lineupSlot": "RB",
         "lineupSlotId": 2,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 4567750,
@@ -1481,7 +1481,7 @@
         "nflTeam": "LAR",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 16800,
