@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 14,
-  "updatedAt": "2026-12-09T21:49:07.141006+00:00",
+  "updatedAt": "2026-12-10T10:00:49.573051+00:00",
   "standings": [
     {
       "rank": 1,
@@ -72,7 +72,7 @@
       "pointsAgainst": 1764.1,
       "streakType": "LOSS",
       "streakLength": 2,
-      "playoffPct": 98.8,
+      "playoffPct": 98.9,
       "playoffSeed": 4,
       "waiverRank": 6
     },
@@ -90,7 +90,7 @@
       "pointsAgainst": 1550.5,
       "streakType": "LOSS",
       "streakLength": 2,
-      "playoffPct": 99.2,
+      "playoffPct": 99.0,
       "playoffSeed": 5,
       "waiverRank": 5
     },
@@ -108,7 +108,7 @@
       "pointsAgainst": 1448.5,
       "streakType": "WIN",
       "streakLength": 1,
-      "playoffPct": 81.3,
+      "playoffPct": 81.0,
       "playoffSeed": 6,
       "waiverRank": 4
     },
@@ -126,7 +126,7 @@
       "pointsAgainst": 1593.4,
       "streakType": "WIN",
       "streakLength": 2,
-      "playoffPct": 20.7,
+      "playoffPct": 21.1,
       "playoffSeed": 7,
       "waiverRank": 3
     },
@@ -578,7 +578,7 @@
         "nflTeam": "GB",
         "lineupSlot": "WR",
         "lineupSlotId": 4,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 4385690,
@@ -733,7 +733,7 @@
         "nflTeam": "LAR",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": 4569173,
@@ -751,7 +751,7 @@
         "nflTeam": "CHI",
         "lineupSlot": "QB",
         "lineupSlotId": 0,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": 3916148,
@@ -998,7 +998,7 @@
         "nflTeam": "GB",
         "lineupSlot": "RB",
         "lineupSlotId": 2,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 3040151,
@@ -1472,7 +1472,7 @@
         "nflTeam": "CHI",
         "lineupSlot": "RB",
         "lineupSlotId": 2,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 4426388,
@@ -1785,7 +1785,7 @@
         "wins": 7,
         "losses": 6,
         "ties": 0,
-        "playoffPct": 98.8
+        "playoffPct": 98.9
       },
       {
         "seed": 5,
@@ -1796,7 +1796,7 @@
         "wins": 7,
         "losses": 6,
         "ties": 0,
-        "playoffPct": 99.2
+        "playoffPct": 99.0
       },
       {
         "seed": 6,
@@ -1807,7 +1807,7 @@
         "wins": 7,
         "losses": 6,
         "ties": 0,
-        "playoffPct": 81.3
+        "playoffPct": 81.0
       }
     ],
     "basementField": [
@@ -1820,7 +1820,7 @@
         "wins": 6,
         "losses": 7,
         "ties": 0,
-        "playoffPct": 20.7
+        "playoffPct": 21.1
       },
       {
         "seed": 8,
