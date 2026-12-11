@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 14,
-  "updatedAt": "2026-12-11T03:18:21.938095+00:00",
+  "updatedAt": "2026-12-11T19:52:52.479136+00:00",
   "standings": [
     {
       "rank": 1,
@@ -20,7 +20,7 @@
       "streakLength": 8,
       "playoffPct": 100.0,
       "playoffSeed": 1,
-      "waiverRank": 10
+      "waiverRank": 9
     },
     {
       "rank": 2,
@@ -38,7 +38,7 @@
       "streakLength": 1,
       "playoffPct": 100.0,
       "playoffSeed": 2,
-      "waiverRank": 9
+      "waiverRank": 8
     },
     {
       "rank": 3,
@@ -72,7 +72,7 @@
       "pointsAgainst": 1764.1,
       "streakType": "LOSS",
       "streakLength": 2,
-      "playoffPct": 98.9,
+      "playoffPct": 99.6,
       "playoffSeed": 4,
       "waiverRank": 6
     },
@@ -90,7 +90,7 @@
       "pointsAgainst": 1550.5,
       "streakType": "LOSS",
       "streakLength": 2,
-      "playoffPct": 99.0,
+      "playoffPct": 99.6,
       "playoffSeed": 5,
       "waiverRank": 5
     },
@@ -108,7 +108,7 @@
       "pointsAgainst": 1448.5,
       "streakType": "WIN",
       "streakLength": 1,
-      "playoffPct": 81.0,
+      "playoffPct": 87.3,
       "playoffSeed": 6,
       "waiverRank": 4
     },
@@ -126,7 +126,7 @@
       "pointsAgainst": 1593.4,
       "streakType": "WIN",
       "streakLength": 2,
-      "playoffPct": 21.1,
+      "playoffPct": 13.5,
       "playoffSeed": 7,
       "waiverRank": 3
     },
@@ -164,7 +164,7 @@
       "streakLength": 1,
       "playoffPct": 0.0,
       "playoffSeed": 9,
-      "waiverRank": 8
+      "waiverRank": 10
     },
     {
       "rank": 10,
@@ -192,44 +192,44 @@
       "homeTeamId": 12,
       "awayScore": 0.0,
       "homeScore": 0.0,
-      "awayProjection": 126.77,
-      "homeProjection": 132.76
+      "awayProjection": 126.76,
+      "homeProjection": 142.85
     },
     {
       "week": 14,
       "awayTeamId": 6,
       "homeTeamId": 8,
-      "awayScore": 1.0,
-      "homeScore": 13.2,
-      "awayProjection": 118.24,
-      "homeProjection": 133.93
+      "awayScore": 6.0,
+      "homeScore": 15.3,
+      "awayProjection": 123.54,
+      "homeProjection": 115.35
     },
     {
       "week": 14,
       "awayTeamId": 4,
       "homeTeamId": 11,
       "awayScore": 0.0,
-      "homeScore": 9.3,
-      "awayProjection": 125.07,
-      "homeProjection": 91.0
+      "homeScore": 11.0,
+      "awayProjection": 125.1,
+      "homeProjection": 89.75
     },
     {
       "week": 14,
       "awayTeamId": 3,
       "homeTeamId": 1,
-      "awayScore": 6.0,
+      "awayScore": 4.9,
       "homeScore": 0.0,
-      "awayProjection": 115.39,
-      "homeProjection": 126.63
+      "awayProjection": 108.19,
+      "homeProjection": 126.65
     },
     {
       "week": 14,
       "awayTeamId": 5,
       "homeTeamId": 10,
-      "awayScore": 10.0,
-      "homeScore": 1.5,
-      "awayProjection": 113.59,
-      "homeProjection": 95.16
+      "awayScore": 13.0,
+      "homeScore": 3.4,
+      "awayProjection": 117.39,
+      "homeProjection": 94.35
     }
   ],
   "rosters": {
@@ -459,7 +459,7 @@
         "nflTeam": "PHI",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "DOUBTFUL"
       },
       {
         "playerId": 4685720,
@@ -963,10 +963,10 @@
         "injuryStatus": "ACTIVE"
       },
       {
-        "playerId": 4608686,
-        "name": "Kyle Monangai",
+        "playerId": 5081397,
+        "name": "Dylan Sampson",
         "position": "RB",
-        "nflTeam": "CHI",
+        "nflTeam": "CLE",
         "lineupSlot": "FLEX",
         "lineupSlotId": 23,
         "injuryStatus": "ACTIVE"
@@ -1070,7 +1070,7 @@
         "nflTeam": "MIA",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "DOUBTFUL"
       },
       {
         "playerId": 4567750,
@@ -1088,7 +1088,7 @@
         "nflTeam": "CLE",
         "lineupSlot": "RB",
         "lineupSlotId": 2,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "OUT"
       },
       {
         "playerId": 4688813,
@@ -1392,15 +1392,6 @@
         "injuryStatus": "ACTIVE"
       },
       {
-        "playerId": 17372,
-        "name": "Chris Boswell",
-        "position": "K",
-        "nflTeam": "PIT",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
-        "injuryStatus": "ACTIVE"
-      },
-      {
         "playerId": 4241463,
         "name": "Jerry Jeudy",
         "position": "WR",
@@ -1425,6 +1416,15 @@
         "nflTeam": "DEN",
         "lineupSlot": "WR",
         "lineupSlotId": 4,
+        "injuryStatus": "ACTIVE"
+      },
+      {
+        "playerId": 4360698,
+        "name": "Joe Milton III",
+        "position": "QB",
+        "nflTeam": "PHI",
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
       }
     ],
@@ -1598,8 +1598,8 @@
         "name": "Omarion Hampton",
         "position": "RB",
         "nflTeam": "LAC",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
+        "lineupSlot": "FLEX",
+        "lineupSlotId": 23,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -1652,8 +1652,8 @@
         "name": "Brandon Aubrey",
         "position": "K",
         "nflTeam": "DAL",
-        "lineupSlot": "K",
-        "lineupSlotId": 17,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -1661,8 +1661,8 @@
         "name": "Matthew Golden",
         "position": "WR",
         "nflTeam": "GB",
-        "lineupSlot": "FLEX",
-        "lineupSlotId": 23,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "QUESTIONABLE"
       },
       {
@@ -1724,8 +1724,8 @@
         "name": "Jason Sanders",
         "position": "K",
         "nflTeam": "NYJ",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
+        "lineupSlot": "K",
+        "lineupSlotId": 17,
         "injuryStatus": "ACTIVE"
       }
     ]
@@ -1785,7 +1785,7 @@
         "wins": 7,
         "losses": 6,
         "ties": 0,
-        "playoffPct": 98.9
+        "playoffPct": 99.6
       },
       {
         "seed": 5,
@@ -1796,7 +1796,7 @@
         "wins": 7,
         "losses": 6,
         "ties": 0,
-        "playoffPct": 99.0
+        "playoffPct": 99.6
       },
       {
         "seed": 6,
@@ -1807,7 +1807,7 @@
         "wins": 7,
         "losses": 6,
         "ties": 0,
-        "playoffPct": 81.0
+        "playoffPct": 87.3
       }
     ],
     "basementField": [
@@ -1820,7 +1820,7 @@
         "wins": 6,
         "losses": 7,
         "ties": 0,
-        "playoffPct": 21.1
+        "playoffPct": 13.5
       },
       {
         "seed": 8,
