@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 14,
-  "updatedAt": "2026-12-13T02:10:57.698396+00:00",
+  "updatedAt": "2026-12-13T16:01:39.546582+00:00",
   "standings": [
     {
       "rank": 1,
@@ -72,7 +72,7 @@
       "pointsAgainst": 1764.1,
       "streakType": "LOSS",
       "streakLength": 2,
-      "playoffPct": 99.8,
+      "playoffPct": 99.5,
       "playoffSeed": 4,
       "waiverRank": 6
     },
@@ -108,7 +108,7 @@
       "pointsAgainst": 1448.5,
       "streakType": "WIN",
       "streakLength": 1,
-      "playoffPct": 88.0,
+      "playoffPct": 88.4,
       "playoffSeed": 6,
       "waiverRank": 4
     },
@@ -126,7 +126,7 @@
       "pointsAgainst": 1593.4,
       "streakType": "WIN",
       "streakLength": 2,
-      "playoffPct": 12.7,
+      "playoffPct": 12.4,
       "playoffSeed": 7,
       "waiverRank": 3
     },
@@ -192,8 +192,8 @@
       "homeTeamId": 12,
       "awayScore": 0.0,
       "homeScore": 0.0,
-      "awayProjection": 129.0,
-      "homeProjection": 142.66
+      "awayProjection": 129.19,
+      "homeProjection": 132.84
     },
     {
       "week": 14,
@@ -201,8 +201,8 @@
       "homeTeamId": 8,
       "awayScore": 6.0,
       "homeScore": 15.3,
-      "awayProjection": 123.47,
-      "homeProjection": 100.74
+      "awayProjection": 127.65,
+      "homeProjection": 102.64
     },
     {
       "week": 14,
@@ -210,8 +210,8 @@
       "homeTeamId": 11,
       "awayScore": 0.0,
       "homeScore": 11.0,
-      "awayProjection": 125.08,
-      "homeProjection": 109.8
+      "awayProjection": 128.77,
+      "homeProjection": 95.23
     },
     {
       "week": 14,
@@ -220,7 +220,7 @@
       "awayScore": 4.9,
       "homeScore": 0.0,
       "awayProjection": 108.2,
-      "homeProjection": 126.65
+      "homeProjection": 126.87
     },
     {
       "week": 14,
@@ -228,7 +228,7 @@
       "homeTeamId": 10,
       "awayScore": 13.0,
       "homeScore": 3.4,
-      "awayProjection": 117.35,
+      "awayProjection": 124.7,
       "homeProjection": 94.35
     }
   ],
@@ -722,8 +722,8 @@
         "name": "Colston Loveland",
         "position": "TE",
         "nflTeam": "CHI",
-        "lineupSlot": "TE",
-        "lineupSlotId": 6,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "OUT"
       },
       {
@@ -812,8 +812,8 @@
         "name": "Darren Waller",
         "position": "TE",
         "nflTeam": "CAR",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
+        "lineupSlot": "TE",
+        "lineupSlotId": 6,
         "injuryStatus": "QUESTIONABLE"
       },
       {
@@ -954,15 +954,6 @@
         "injuryStatus": "ACTIVE"
       },
       {
-        "playerId": 5081397,
-        "name": "Dylan Sampson",
-        "position": "RB",
-        "nflTeam": "CLE",
-        "lineupSlot": "FLEX",
-        "lineupSlotId": 23,
-        "injuryStatus": "ACTIVE"
-      },
-      {
         "playerId": -16005,
         "name": "Browns D/ST",
         "position": "D/ST",
@@ -978,6 +969,15 @@
         "nflTeam": "PIT",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
+        "injuryStatus": "ACTIVE"
+      },
+      {
+        "playerId": 4608686,
+        "name": "Kyle Monangai",
+        "position": "RB",
+        "nflTeam": "CHI",
+        "lineupSlot": "FLEX",
+        "lineupSlotId": 23,
         "injuryStatus": "ACTIVE"
       }
     ],
@@ -1598,8 +1598,8 @@
         "name": "Jahmyr Gibbs",
         "position": "RB",
         "nflTeam": "DET",
-        "lineupSlot": "RB",
-        "lineupSlotId": 2,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "QUESTIONABLE"
       },
       {
@@ -1616,8 +1616,8 @@
         "name": "Omarion Hampton",
         "position": "RB",
         "nflTeam": "LAC",
-        "lineupSlot": "FLEX",
-        "lineupSlotId": 23,
+        "lineupSlot": "RB",
+        "lineupSlotId": 2,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -1679,8 +1679,8 @@
         "name": "Matthew Golden",
         "position": "WR",
         "nflTeam": "GB",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
+        "lineupSlot": "FLEX",
+        "lineupSlotId": 23,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -1720,15 +1720,6 @@
         "injuryStatus": "ACTIVE"
       },
       {
-        "playerId": 4870795,
-        "name": "Makai Lemon",
-        "position": "WR",
-        "nflTeam": "PHI",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
-        "injuryStatus": "ACTIVE"
-      },
-      {
         "playerId": -16028,
         "name": "Commanders D/ST",
         "position": "D/ST",
@@ -1744,6 +1735,15 @@
         "nflTeam": "NYJ",
         "lineupSlot": "K",
         "lineupSlotId": 17,
+        "injuryStatus": "ACTIVE"
+      },
+      {
+        "playerId": 4912274,
+        "name": "Sione Vaki",
+        "position": "RB",
+        "nflTeam": "DET",
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
       }
     ]
@@ -1803,7 +1803,7 @@
         "wins": 7,
         "losses": 6,
         "ties": 0,
-        "playoffPct": 99.8
+        "playoffPct": 99.5
       },
       {
         "seed": 5,
@@ -1825,7 +1825,7 @@
         "wins": 7,
         "losses": 6,
         "ties": 0,
-        "playoffPct": 88.0
+        "playoffPct": 88.4
       }
     ],
     "basementField": [
@@ -1838,7 +1838,7 @@
         "wins": 6,
         "losses": 7,
         "ties": 0,
-        "playoffPct": 12.7
+        "playoffPct": 12.4
       },
       {
         "seed": 8,
