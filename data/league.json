@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 15,
-  "updatedAt": "2026-12-17T19:13:38.888250+00:00",
+  "updatedAt": "2026-12-17T22:52:29.622584+00:00",
   "standings": [
     {
       "rank": 1,
@@ -193,7 +193,7 @@
       "awayScore": 0.0,
       "homeScore": 0.0,
       "awayProjection": 0,
-      "homeProjection": 124.78
+      "homeProjection": 124.76
     },
     {
       "week": 15,
@@ -201,8 +201,8 @@
       "homeTeamId": 1,
       "awayScore": 0.0,
       "homeScore": 0.0,
-      "awayProjection": 136.0,
-      "homeProjection": 140.33
+      "awayProjection": 135.95,
+      "homeProjection": 143.88
     },
     {
       "week": 15,
@@ -210,7 +210,7 @@
       "homeTeamId": 4,
       "awayScore": 0.0,
       "homeScore": 0.0,
-      "awayProjection": 113.9,
+      "awayProjection": 102.83,
       "homeProjection": 122.77
     },
     {
@@ -220,7 +220,7 @@
       "awayScore": 0.0,
       "homeScore": 0.0,
       "awayProjection": 0,
-      "homeProjection": 137.4
+      "homeProjection": 137.36
     },
     {
       "week": 15,
@@ -228,8 +228,8 @@
       "homeTeamId": 3,
       "awayScore": 0.0,
       "homeScore": 0.0,
-      "awayProjection": 92.97,
-      "homeProjection": 131.77
+      "awayProjection": 85.88,
+      "homeProjection": 133.38
     },
     {
       "week": 15,
@@ -237,8 +237,8 @@
       "homeTeamId": 10,
       "awayScore": 0.0,
       "homeScore": 0.0,
-      "awayProjection": 132.76,
-      "homeProjection": 106.52
+      "awayProjection": 132.8,
+      "homeProjection": 106.53
     }
   ],
   "rosters": {
@@ -286,7 +286,7 @@
         "nflTeam": "CIN",
         "lineupSlot": "QB",
         "lineupSlotId": 0,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": -16014,
@@ -379,10 +379,10 @@
         "injuryStatus": "ACTIVE"
       },
       {
-        "playerId": 3054212,
-        "name": "Jonnu Smith",
-        "position": "TE",
-        "nflTeam": "GB",
+        "playerId": 3052587,
+        "name": "Baker Mayfield",
+        "position": "QB",
+        "nflTeam": "TB",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
@@ -468,7 +468,7 @@
         "nflTeam": "PHI",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "OUT"
       },
       {
         "playerId": 4685720,
@@ -531,7 +531,7 @@
         "nflTeam": "SEA",
         "lineupSlot": "RB",
         "lineupSlotId": 2,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": -16002,
@@ -596,7 +596,7 @@
         "nflTeam": "GB",
         "lineupSlot": "WR",
         "lineupSlotId": 4,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": 4385690,
@@ -659,7 +659,7 @@
         "nflTeam": "MIA",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": 4373626,
@@ -760,7 +760,7 @@
         "nflTeam": "NE",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 4431611,
@@ -778,7 +778,7 @@
         "nflTeam": "TEN",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": 3916433,
@@ -823,7 +823,7 @@
         "nflTeam": "CAR",
         "lineupSlot": "TE",
         "lineupSlotId": 6,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "DOUBTFUL"
       },
       {
         "playerId": 4035687,
@@ -1061,7 +1061,7 @@
         "nflTeam": "JAX",
         "lineupSlot": "FLEX",
         "lineupSlotId": 23,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": 4882093,
@@ -1562,7 +1562,7 @@
         "nflTeam": "NYJ",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": 4689936,
@@ -1589,7 +1589,7 @@
         "nflTeam": "DET",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       }
     ],
     "12": [
@@ -1690,7 +1690,7 @@
         "nflTeam": "KC",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": 4241416,
