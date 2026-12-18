@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 15,
-  "updatedAt": "2026-12-18T01:54:28.014182+00:00",
+  "updatedAt": "2026-12-18T07:46:52.060361+00:00",
   "standings": [
     {
       "rank": 1,
@@ -191,18 +191,18 @@
       "awayTeamId": null,
       "homeTeamId": 12,
       "awayScore": 0.0,
-      "homeScore": 1.7,
+      "homeScore": 8.6,
       "awayProjection": 0,
-      "homeProjection": 123.54
+      "homeProjection": 121.66
     },
     {
       "week": 15,
       "awayTeamId": 6,
       "homeTeamId": 1,
-      "awayScore": 0.0,
-      "homeScore": 27.9,
-      "awayProjection": 132.71,
-      "homeProjection": 154.58
+      "awayScore": 4.3,
+      "homeScore": 48.7,
+      "awayProjection": 127.31,
+      "homeProjection": 147.79
     },
     {
       "week": 15,
@@ -218,9 +218,9 @@
       "awayTeamId": null,
       "homeTeamId": 9,
       "awayScore": 0.0,
-      "homeScore": 15.0,
+      "homeScore": 32.5,
       "awayProjection": 0,
-      "homeProjection": 145.05
+      "homeProjection": 140.63
     },
     {
       "week": 15,
@@ -228,16 +228,16 @@
       "homeTeamId": 3,
       "awayScore": 0.0,
       "homeScore": 0.0,
-      "awayProjection": 85.88,
+      "awayProjection": 112.91,
       "homeProjection": 133.38
     },
     {
       "week": 15,
       "awayTeamId": 8,
       "homeTeamId": 10,
-      "awayScore": 2.8,
+      "awayScore": 13.8,
       "homeScore": 0.0,
-      "awayProjection": 132.06,
+      "awayProjection": 132.45,
       "homeProjection": 106.53
     }
   ],
@@ -304,7 +304,7 @@
         "nflTeam": "SF",
         "lineupSlot": "WR",
         "lineupSlotId": 4,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 4426354,
@@ -352,15 +352,6 @@
         "injuryStatus": "ACTIVE"
       },
       {
-        "playerId": 3042519,
-        "name": "Aaron Jones Sr.",
-        "position": "RB",
-        "nflTeam": "MIN",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
-        "injuryStatus": "ACTIVE"
-      },
-      {
         "playerId": 4695883,
         "name": "Jalen Coker",
         "position": "WR",
@@ -383,6 +374,15 @@
         "name": "Baker Mayfield",
         "position": "QB",
         "nflTeam": "TB",
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
+        "injuryStatus": "ACTIVE"
+      },
+      {
+        "playerId": 4601080,
+        "name": "Raheim Sanders",
+        "position": "RB",
+        "nflTeam": "CLE",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
@@ -722,8 +722,8 @@
         "name": "Bucky Irving",
         "position": "RB",
         "nflTeam": "TB",
-        "lineupSlot": "RB",
-        "lineupSlotId": 2,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "QUESTIONABLE"
       },
       {
@@ -776,8 +776,8 @@
         "name": "Tony Pollard",
         "position": "RB",
         "nflTeam": "TEN",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
+        "lineupSlot": "RB",
+        "lineupSlotId": 2,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -812,8 +812,8 @@
         "name": "Hunter Henry",
         "position": "TE",
         "nflTeam": "NE",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
+        "lineupSlot": "TE",
+        "lineupSlotId": 6,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -821,8 +821,8 @@
         "name": "Darren Waller",
         "position": "TE",
         "nflTeam": "CAR",
-        "lineupSlot": "TE",
-        "lineupSlotId": 6,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "DOUBTFUL"
       },
       {
@@ -1663,7 +1663,7 @@
         "nflTeam": "SF",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 3953687,
