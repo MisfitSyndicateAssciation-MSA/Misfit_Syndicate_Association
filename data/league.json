@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 15,
-  "updatedAt": "2026-12-18T07:46:52.060361+00:00",
+  "updatedAt": "2026-12-18T14:27:42.242859+00:00",
   "standings": [
     {
       "rank": 1,
@@ -193,7 +193,7 @@
       "awayScore": 0.0,
       "homeScore": 8.6,
       "awayProjection": 0,
-      "homeProjection": 121.66
+      "homeProjection": 122.33
     },
     {
       "week": 15,
@@ -238,7 +238,7 @@
       "awayScore": 13.8,
       "homeScore": 0.0,
       "awayProjection": 132.45,
-      "homeProjection": 106.53
+      "homeProjection": 106.47
     }
   ],
   "rosters": {
