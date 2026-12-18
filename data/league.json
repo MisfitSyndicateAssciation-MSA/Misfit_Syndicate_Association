@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 15,
-  "updatedAt": "2026-12-18T19:12:32.848594+00:00",
+  "updatedAt": "2026-12-18T22:50:49.092531+00:00",
   "standings": [
     {
       "rank": 1,
@@ -202,7 +202,7 @@
       "awayScore": 4.3,
       "homeScore": 48.7,
       "awayProjection": 127.32,
-      "homeProjection": 147.79
+      "homeProjection": 145.97
     },
     {
       "week": 15,
@@ -352,21 +352,12 @@
         "injuryStatus": "ACTIVE"
       },
       {
-        "playerId": 4695883,
-        "name": "Jalen Coker",
-        "position": "WR",
-        "nflTeam": "CAR",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
-        "injuryStatus": "ACTIVE"
-      },
-      {
         "playerId": 4372780,
         "name": "Tommy Tremble",
         "position": "TE",
         "nflTeam": "CAR",
-        "lineupSlot": "TE",
-        "lineupSlotId": 6,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -385,6 +376,15 @@
         "nflTeam": "CLE",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
+        "injuryStatus": "ACTIVE"
+      },
+      {
+        "playerId": 3054212,
+        "name": "Jonnu Smith",
+        "position": "TE",
+        "nflTeam": "GB",
+        "lineupSlot": "TE",
+        "lineupSlotId": 6,
         "injuryStatus": "ACTIVE"
       }
     ],
@@ -450,7 +450,7 @@
         "nflTeam": "CLE",
         "lineupSlot": "TE",
         "lineupSlotId": 6,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": 4047650,
@@ -870,7 +870,7 @@
         "nflTeam": "LV",
         "lineupSlot": "TE",
         "lineupSlotId": 6,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": 4361579,
@@ -922,8 +922,8 @@
         "name": "Trevor Lawrence",
         "position": "QB",
         "nflTeam": "JAX",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
+        "lineupSlot": "IR",
+        "lineupSlotId": 21,
         "injuryStatus": "OUT"
       },
       {
@@ -988,6 +988,15 @@
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
+      },
+      {
+        "playerId": 4699354,
+        "name": "Harrison Wallace III",
+        "position": "WR",
+        "nflTeam": "ARI",
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
+        "injuryStatus": "ACTIVE"
       }
     ],
     "8": [
@@ -1016,7 +1025,7 @@
         "nflTeam": "GB",
         "lineupSlot": "RB",
         "lineupSlotId": 2,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": 3040151,
@@ -1070,7 +1079,7 @@
         "nflTeam": "JAX",
         "lineupSlot": "RB",
         "lineupSlotId": 2,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": 15847,
@@ -1589,7 +1598,7 @@
         "nflTeam": "DET",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "OUT"
       }
     ],
     "12": [
@@ -1600,7 +1609,7 @@
         "nflTeam": "DET",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": 4870808,
@@ -1627,7 +1636,7 @@
         "nflTeam": "BAL",
         "lineupSlot": "WR",
         "lineupSlotId": 4,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": 4241478,
@@ -1744,7 +1753,7 @@
         "nflTeam": "DET",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "OUT"
       }
     ]
   },
