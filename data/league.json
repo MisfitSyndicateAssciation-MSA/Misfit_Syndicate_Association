@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 15,
-  "updatedAt": "2026-12-18T22:50:49.092531+00:00",
+  "updatedAt": "2026-12-19T01:46:43.817218+00:00",
   "standings": [
     {
       "rank": 1,
@@ -201,7 +201,7 @@
       "homeTeamId": 1,
       "awayScore": 4.3,
       "homeScore": 48.7,
-      "awayProjection": 127.32,
+      "awayProjection": 126.05,
       "homeProjection": 145.97
     },
     {
@@ -877,8 +877,8 @@
         "name": "Javonte Williams",
         "position": "RB",
         "nflTeam": "DAL",
-        "lineupSlot": "RB",
-        "lineupSlotId": 2,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -967,8 +967,8 @@
         "name": "Sean Tucker",
         "position": "RB",
         "nflTeam": "TB",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
+        "lineupSlot": "RB",
+        "lineupSlotId": 2,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -1113,8 +1113,8 @@
         "name": "Quinshon Judkins",
         "position": "RB",
         "nflTeam": "CLE",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
+        "lineupSlot": "IR",
+        "lineupSlotId": 21,
         "injuryStatus": "OUT"
       },
       {
@@ -1142,6 +1142,15 @@
         "nflTeam": "TB",
         "lineupSlot": "K",
         "lineupSlotId": 17,
+        "injuryStatus": "ACTIVE"
+      },
+      {
+        "playerId": 5081397,
+        "name": "Dylan Sampson",
+        "position": "RB",
+        "nflTeam": "CLE",
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
       }
     ],
