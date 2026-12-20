@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 15,
-  "updatedAt": "2026-12-19T23:27:37.398734+00:00",
+  "updatedAt": "2026-12-20T02:14:54.189105+00:00",
   "standings": [
     {
       "rank": 1,
@@ -193,52 +193,52 @@
       "awayScore": 0.0,
       "homeScore": 8.6,
       "awayProjection": 0,
-      "homeProjection": 130.55
+      "homeProjection": 130.54
     },
     {
       "week": 15,
       "awayTeamId": 6,
       "homeTeamId": 1,
       "awayScore": 4.3,
-      "homeScore": 48.7,
-      "awayProjection": 126.07,
-      "homeProjection": 144.99
+      "homeScore": 51.7,
+      "awayProjection": 127.2,
+      "homeProjection": 144.96
     },
     {
       "week": 15,
       "awayTeamId": 11,
       "homeTeamId": 4,
-      "awayScore": 0.0,
-      "homeScore": 0.0,
-      "awayProjection": 114.31,
-      "homeProjection": 122.25
+      "awayScore": 14.4,
+      "homeScore": 2.4,
+      "awayProjection": 116.33,
+      "homeProjection": 118.89
     },
     {
       "week": 15,
       "awayTeamId": null,
       "homeTeamId": 9,
       "awayScore": 0.0,
-      "homeScore": 32.5,
+      "homeScore": 44.8,
       "awayProjection": 0,
-      "homeProjection": 140.6
+      "homeProjection": 142.13
     },
     {
       "week": 15,
       "awayTeamId": 5,
       "homeTeamId": 3,
-      "awayScore": 4.5,
-      "homeScore": 3.5,
-      "awayProjection": 106.59,
-      "homeProjection": 120.83
+      "awayScore": 52.8,
+      "homeScore": 7.7,
+      "awayProjection": 133.94,
+      "homeProjection": 115.26
     },
     {
       "week": 15,
       "awayTeamId": 8,
       "homeTeamId": 10,
       "awayScore": 13.8,
-      "homeScore": 15.6,
-      "awayProjection": 130.67,
-      "homeProjection": 109.15
+      "homeScore": 13.6,
+      "awayProjection": 130.85,
+      "homeProjection": 102.43
     }
   ],
   "rosters": {
@@ -489,21 +489,12 @@
         "injuryStatus": "ACTIVE"
       },
       {
-        "playerId": 4429059,
-        "name": "Woody Marks",
-        "position": "RB",
-        "nflTeam": "HOU",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
-        "injuryStatus": "ACTIVE"
-      },
-      {
         "playerId": 4568490,
         "name": "RJ Harvey",
         "position": "RB",
         "nflTeam": "DEN",
-        "lineupSlot": "IR",
-        "lineupSlotId": 21,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -531,7 +522,7 @@
         "nflTeam": "SEA",
         "lineupSlot": "RB",
         "lineupSlotId": 2,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": -16002,
@@ -1326,7 +1317,7 @@
         "nflTeam": "PHI",
         "lineupSlot": "RB",
         "lineupSlotId": 2,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 4431459,
@@ -1461,7 +1452,7 @@
         "nflTeam": "PHI",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       }
     ],
     "11": [
