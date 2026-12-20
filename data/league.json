@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 15,
-  "updatedAt": "2026-12-20T14:43:03.447922+00:00",
+  "updatedAt": "2026-12-20T18:53:56.743989+00:00",
   "standings": [
     {
       "rank": 1,
@@ -191,54 +191,54 @@
       "awayTeamId": null,
       "homeTeamId": 12,
       "awayScore": 0.0,
-      "homeScore": 8.6,
+      "homeScore": 22.0,
       "awayProjection": 0,
-      "homeProjection": 130.45
+      "homeProjection": 114.54
     },
     {
       "week": 15,
       "awayTeamId": 6,
       "homeTeamId": 1,
-      "awayScore": 4.3,
-      "homeScore": 57.7,
-      "awayProjection": 127.2,
-      "homeProjection": 144.54
+      "awayScore": 25.2,
+      "homeScore": 70.7,
+      "awayProjection": 130.65,
+      "homeProjection": 137.34
     },
     {
       "week": 15,
       "awayTeamId": 11,
       "homeTeamId": 4,
-      "awayScore": 56.2,
-      "homeScore": 11.5,
-      "awayProjection": 132.03,
-      "homeProjection": 115.8
+      "awayScore": 66.2,
+      "homeScore": 32.4,
+      "awayProjection": 133.09,
+      "homeProjection": 113.96
     },
     {
       "week": 15,
       "awayTeamId": null,
       "homeTeamId": 9,
       "awayScore": 0.0,
-      "homeScore": 54.7,
+      "homeScore": 69.3,
       "awayProjection": 0,
-      "homeProjection": 146.32
+      "homeProjection": 142.75
     },
     {
       "week": 15,
       "awayTeamId": 5,
       "homeTeamId": 3,
-      "awayScore": 79.7,
-      "homeScore": 7.7,
-      "awayProjection": 138.47,
-      "homeProjection": 115.26
+      "awayScore": 87.1,
+      "homeScore": 61.2,
+      "awayProjection": 136.87,
+      "homeProjection": 139.08
     },
     {
       "week": 15,
       "awayTeamId": 8,
       "homeTeamId": 10,
-      "awayScore": 13.8,
-      "homeScore": 13.6,
-      "awayProjection": 130.85,
-      "homeProjection": 102.43
+      "awayScore": 35.3,
+      "homeScore": 15.0,
+      "awayProjection": 120.2,
+      "homeProjection": 87.18
     }
   ],
   "rosters": {
@@ -405,7 +405,7 @@
         "nflTeam": "ATL",
         "lineupSlot": "WR",
         "lineupSlotId": 4,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 4428331,
@@ -814,7 +814,7 @@
         "nflTeam": "CAR",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "DOUBTFUL"
+        "injuryStatus": "OUT"
       },
       {
         "playerId": 4035687,
@@ -868,8 +868,8 @@
         "name": "Javonte Williams",
         "position": "RB",
         "nflTeam": "DAL",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
+        "lineupSlot": "RB",
+        "lineupSlotId": 2,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -886,8 +886,8 @@
         "name": "Jaylen Warren",
         "position": "RB",
         "nflTeam": "PIT",
-        "lineupSlot": "FLEX",
-        "lineupSlotId": 23,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -958,8 +958,8 @@
         "name": "Sean Tucker",
         "position": "RB",
         "nflTeam": "TB",
-        "lineupSlot": "RB",
-        "lineupSlotId": 2,
+        "lineupSlot": "FLEX",
+        "lineupSlotId": 23,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -1088,7 +1088,7 @@
         "nflTeam": "MIA",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "OUT"
       },
       {
         "playerId": 4567750,
@@ -1198,7 +1198,7 @@
         "nflTeam": "TEN",
         "lineupSlot": "FLEX",
         "lineupSlotId": 23,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 4361050,
@@ -1589,7 +1589,7 @@
         "nflTeam": "CLE",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": 4361529,
