@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 15,
-  "updatedAt": "2026-12-20T18:53:56.743989+00:00",
+  "updatedAt": "2026-12-20T22:07:34.909170+00:00",
   "standings": [
     {
       "rank": 1,
@@ -191,54 +191,54 @@
       "awayTeamId": null,
       "homeTeamId": 12,
       "awayScore": 0.0,
-      "homeScore": 22.0,
+      "homeScore": 85.3,
       "awayProjection": 0,
-      "homeProjection": 114.54
+      "homeProjection": 128.01
     },
     {
       "week": 15,
       "awayTeamId": 6,
       "homeTeamId": 1,
-      "awayScore": 25.2,
-      "homeScore": 70.7,
-      "awayProjection": 130.65,
-      "homeProjection": 137.34
+      "awayScore": 79.8,
+      "homeScore": 104.7,
+      "awayProjection": 129.07,
+      "homeProjection": 117.94
     },
     {
       "week": 15,
       "awayTeamId": 11,
       "homeTeamId": 4,
-      "awayScore": 66.2,
-      "homeScore": 32.4,
-      "awayProjection": 133.09,
-      "homeProjection": 113.96
+      "awayScore": 65.5,
+      "homeScore": 107.1,
+      "awayProjection": 120.7,
+      "homeProjection": 125.59
     },
     {
       "week": 15,
       "awayTeamId": null,
       "homeTeamId": 9,
       "awayScore": 0.0,
-      "homeScore": 69.3,
+      "homeScore": 101.3,
       "awayProjection": 0,
-      "homeProjection": 142.75
+      "homeProjection": 130.61
     },
     {
       "week": 15,
       "awayTeamId": 5,
       "homeTeamId": 3,
-      "awayScore": 87.1,
-      "homeScore": 61.2,
-      "awayProjection": 136.87,
-      "homeProjection": 139.08
+      "awayScore": 119.4,
+      "homeScore": 95.1,
+      "awayProjection": 139.44,
+      "homeProjection": 118.86
     },
     {
       "week": 15,
       "awayTeamId": 8,
       "homeTeamId": 10,
-      "awayScore": 35.3,
-      "homeScore": 15.0,
-      "awayProjection": 120.2,
-      "homeProjection": 87.18
+      "awayScore": 80.7,
+      "homeScore": 57.3,
+      "awayProjection": 118.6,
+      "homeProjection": 86.25
     }
   ],
   "rosters": {
@@ -396,7 +396,7 @@
         "nflTeam": "ATL",
         "lineupSlot": "RB",
         "lineupSlotId": 2,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 4426502,
@@ -1016,7 +1016,7 @@
         "nflTeam": "GB",
         "lineupSlot": "RB",
         "lineupSlotId": 2,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 3040151,
@@ -1162,7 +1162,7 @@
         "nflTeam": "CIN",
         "lineupSlot": "RB",
         "lineupSlotId": 2,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 4567048,
