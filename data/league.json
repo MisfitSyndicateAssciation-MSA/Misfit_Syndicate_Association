@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 15,
-  "updatedAt": "2026-12-20T22:07:34.909170+00:00",
+  "updatedAt": "2026-12-21T01:14:23.464080+00:00",
   "standings": [
     {
       "rank": 1,
@@ -191,44 +191,44 @@
       "awayTeamId": null,
       "homeTeamId": 12,
       "awayScore": 0.0,
-      "homeScore": 85.3,
+      "homeScore": 108.9,
       "awayProjection": 0,
-      "homeProjection": 128.01
+      "homeProjection": 131.93
     },
     {
       "week": 15,
       "awayTeamId": 6,
       "homeTeamId": 1,
-      "awayScore": 79.8,
-      "homeScore": 104.7,
-      "awayProjection": 129.07,
-      "homeProjection": 117.94
+      "awayScore": 120.6,
+      "homeScore": 121.5,
+      "awayProjection": 139.18,
+      "homeProjection": 121.5
     },
     {
       "week": 15,
       "awayTeamId": 11,
       "homeTeamId": 4,
-      "awayScore": 65.5,
-      "homeScore": 107.1,
-      "awayProjection": 120.7,
-      "homeProjection": 125.59
+      "awayScore": 96.1,
+      "homeScore": 106.5,
+      "awayProjection": 126.03,
+      "homeProjection": 116.07
     },
     {
       "week": 15,
       "awayTeamId": null,
       "homeTeamId": 9,
       "awayScore": 0.0,
-      "homeScore": 101.3,
+      "homeScore": 111.3,
       "awayProjection": 0,
-      "homeProjection": 130.61
+      "homeProjection": 134.0
     },
     {
       "week": 15,
       "awayTeamId": 5,
       "homeTeamId": 3,
-      "awayScore": 119.4,
+      "awayScore": 128.6,
       "homeScore": 95.1,
-      "awayProjection": 139.44,
+      "awayProjection": 140.49,
       "homeProjection": 118.86
     },
     {
@@ -236,9 +236,9 @@
       "awayTeamId": 8,
       "homeTeamId": 10,
       "awayScore": 80.7,
-      "homeScore": 57.3,
+      "homeScore": 79.3,
       "awayProjection": 118.6,
-      "homeProjection": 86.25
+      "homeProjection": 87.09
     }
   ],
   "rosters": {
@@ -1452,7 +1452,7 @@
         "nflTeam": "PHI",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "DOUBTFUL"
       }
     ],
     "11": [
@@ -1717,7 +1717,7 @@
         "nflTeam": "MIN",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": -16027,
