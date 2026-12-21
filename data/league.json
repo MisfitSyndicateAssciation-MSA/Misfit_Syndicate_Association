@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 15,
-  "updatedAt": "2026-12-21T01:14:23.464080+00:00",
+  "updatedAt": "2026-12-21T07:21:24.574286+00:00",
   "standings": [
     {
       "rank": 1,
@@ -191,27 +191,27 @@
       "awayTeamId": null,
       "homeTeamId": 12,
       "awayScore": 0.0,
-      "homeScore": 108.9,
+      "homeScore": 142.1,
       "awayProjection": 0,
-      "homeProjection": 131.93
+      "homeProjection": 142.1
     },
     {
       "week": 15,
       "awayTeamId": 6,
       "homeTeamId": 1,
-      "awayScore": 120.6,
+      "awayScore": 127.6,
       "homeScore": 121.5,
-      "awayProjection": 139.18,
+      "awayProjection": 135.94,
       "homeProjection": 121.5
     },
     {
       "week": 15,
       "awayTeamId": 11,
       "homeTeamId": 4,
-      "awayScore": 96.1,
-      "homeScore": 106.5,
-      "awayProjection": 126.03,
-      "homeProjection": 116.07
+      "awayScore": 124.7,
+      "homeScore": 112.8,
+      "awayProjection": 124.7,
+      "homeProjection": 112.8
     },
     {
       "week": 15,
@@ -226,18 +226,18 @@
       "week": 15,
       "awayTeamId": 5,
       "homeTeamId": 3,
-      "awayScore": 128.6,
-      "homeScore": 95.1,
-      "awayProjection": 140.49,
-      "homeProjection": 118.86
+      "awayScore": 131.6,
+      "homeScore": 134.4,
+      "awayProjection": 138.56,
+      "homeProjection": 134.4
     },
     {
       "week": 15,
       "awayTeamId": 8,
       "homeTeamId": 10,
-      "awayScore": 80.7,
+      "awayScore": 106.5,
       "homeScore": 79.3,
-      "awayProjection": 118.6,
+      "awayProjection": 106.5,
       "homeProjection": 87.09
     }
   ],
@@ -998,7 +998,7 @@
         "nflTeam": "DET",
         "lineupSlot": "WR",
         "lineupSlotId": 4,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 4262921,
