@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 16,
-  "updatedAt": "2026-12-22T18:13:39.561755+00:00",
+  "updatedAt": "2026-12-22T23:15:48.515658+00:00",
   "standings": [
     {
       "rank": 1,
@@ -192,8 +192,8 @@
       "homeTeamId": 12,
       "awayScore": 0.0,
       "homeScore": 0.0,
-      "awayProjection": 139.7,
-      "homeProjection": 139.38
+      "awayProjection": 141.53,
+      "homeProjection": 140.19
     },
     {
       "week": 16,
@@ -202,7 +202,7 @@
       "awayScore": 0.0,
       "homeScore": 0.0,
       "awayProjection": 109.99,
-      "homeProjection": 116.44
+      "homeProjection": 101.31
     },
     {
       "week": 16,
@@ -210,8 +210,8 @@
       "homeTeamId": 4,
       "awayScore": 0.0,
       "homeScore": 0.0,
-      "awayProjection": 119.88,
-      "homeProjection": 122.88
+      "awayProjection": 119.54,
+      "homeProjection": 122.61
     },
     {
       "week": 16,
@@ -219,8 +219,8 @@
       "homeTeamId": 5,
       "awayScore": 0.0,
       "homeScore": 0.0,
-      "awayProjection": 131.03,
-      "homeProjection": 121.59
+      "awayProjection": 130.94,
+      "homeProjection": 121.58
     },
     {
       "week": 16,
@@ -229,7 +229,7 @@
       "awayScore": 0.0,
       "homeScore": 0.0,
       "awayProjection": 103.09,
-      "homeProjection": 126.21
+      "homeProjection": 124.75
     }
   ],
   "rosters": {
@@ -578,7 +578,7 @@
         "nflTeam": "GB",
         "lineupSlot": "WR",
         "lineupSlotId": 4,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 4385690,
@@ -859,8 +859,8 @@
         "name": "Javonte Williams",
         "position": "RB",
         "nflTeam": "DAL",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
+        "lineupSlot": "FLEX",
+        "lineupSlotId": 23,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -877,8 +877,8 @@
         "name": "Jaylen Warren",
         "position": "RB",
         "nflTeam": "PIT",
-        "lineupSlot": "RB",
-        "lineupSlotId": 2,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -936,21 +936,12 @@
         "injuryStatus": "ACTIVE"
       },
       {
-        "playerId": 4243331,
-        "name": "Cade Otton",
-        "position": "TE",
-        "nflTeam": "TB",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
-        "injuryStatus": "ACTIVE"
-      },
-      {
         "playerId": 4430871,
         "name": "Sean Tucker",
         "position": "RB",
         "nflTeam": "TB",
-        "lineupSlot": "FLEX",
-        "lineupSlotId": 23,
+        "lineupSlot": "RB",
+        "lineupSlotId": 2,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -1034,7 +1025,7 @@
         "nflTeam": "WAS",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": -16030,
@@ -1708,7 +1699,7 @@
         "nflTeam": "MIN",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": -16027,
