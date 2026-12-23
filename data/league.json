@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 16,
-  "updatedAt": "2026-12-23T03:24:03.603809+00:00",
+  "updatedAt": "2026-12-23T10:39:55.333339+00:00",
   "standings": [
     {
       "rank": 1,
@@ -20,7 +20,7 @@
       "streakLength": 1,
       "playoffPct": 100.0,
       "playoffSeed": 1,
-      "waiverRank": 10
+      "waiverRank": 9
     },
     {
       "rank": 2,
@@ -38,7 +38,7 @@
       "streakLength": 2,
       "playoffPct": 100.0,
       "playoffSeed": 2,
-      "waiverRank": 9
+      "waiverRank": 8
     },
     {
       "rank": 3,
@@ -56,7 +56,7 @@
       "streakLength": 1,
       "playoffPct": 100.0,
       "playoffSeed": 3,
-      "waiverRank": 8
+      "waiverRank": 7
     },
     {
       "rank": 4,
@@ -74,7 +74,7 @@
       "streakLength": 2,
       "playoffPct": 100.0,
       "playoffSeed": 4,
-      "waiverRank": 7
+      "waiverRank": 6
     },
     {
       "rank": 5,
@@ -92,7 +92,7 @@
       "streakLength": 1,
       "playoffPct": 100.0,
       "playoffSeed": 5,
-      "waiverRank": 6
+      "waiverRank": 10
     },
     {
       "rank": 6,
@@ -229,7 +229,7 @@
       "awayScore": 0.0,
       "homeScore": 0.0,
       "awayProjection": 103.09,
-      "homeProjection": 124.75
+      "homeProjection": 107.63
     }
   ],
   "rosters": {
@@ -385,8 +385,8 @@
         "name": "Bijan Robinson",
         "position": "RB",
         "nflTeam": "ATL",
-        "lineupSlot": "RB",
-        "lineupSlotId": 2,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "QUESTIONABLE"
       },
       {
@@ -394,8 +394,8 @@
         "name": "Drake London",
         "position": "WR",
         "nflTeam": "ATL",
-        "lineupSlot": "WR",
-        "lineupSlotId": 4,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "QUESTIONABLE"
       },
       {
@@ -403,8 +403,8 @@
         "name": "Rashee Rice",
         "position": "WR",
         "nflTeam": "KC",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
+        "lineupSlot": "FLEX",
+        "lineupSlotId": 23,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -421,8 +421,8 @@
         "name": "Travis Etienne Jr.",
         "position": "RB",
         "nflTeam": "NO",
-        "lineupSlot": "FLEX",
-        "lineupSlotId": 23,
+        "lineupSlot": "RB",
+        "lineupSlotId": 2,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -448,8 +448,8 @@
         "name": "DK Metcalf",
         "position": "WR",
         "nflTeam": "PIT",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
+        "lineupSlot": "WR",
+        "lineupSlotId": 4,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -484,8 +484,8 @@
         "name": "RJ Harvey",
         "position": "RB",
         "nflTeam": "DEN",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
+        "lineupSlot": "RB",
+        "lineupSlotId": 2,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -511,8 +511,8 @@
         "name": "Zach Charbonnet",
         "position": "RB",
         "nflTeam": "SEA",
-        "lineupSlot": "RB",
-        "lineupSlotId": 2,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "QUESTIONABLE"
       },
       {
@@ -954,19 +954,19 @@
         "injuryStatus": "ACTIVE"
       },
       {
-        "playerId": -16009,
-        "name": "Packers D/ST",
-        "position": "D/ST",
-        "nflTeam": "GB",
+        "playerId": 4699354,
+        "name": "Harrison Wallace III",
+        "position": "WR",
+        "nflTeam": "ARI",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
       },
       {
-        "playerId": 4699354,
-        "name": "Harrison Wallace III",
-        "position": "WR",
-        "nflTeam": "ARI",
+        "playerId": -16005,
+        "name": "Browns D/ST",
+        "position": "D/ST",
+        "nflTeam": "CLE",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
