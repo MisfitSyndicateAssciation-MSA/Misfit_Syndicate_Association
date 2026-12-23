@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 16,
-  "updatedAt": "2026-12-22T23:15:48.515658+00:00",
+  "updatedAt": "2026-12-23T03:24:03.603809+00:00",
   "standings": [
     {
       "rank": 1,
@@ -459,7 +459,7 @@
         "nflTeam": "PHI",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": 4685720,
@@ -1627,7 +1627,7 @@
         "nflTeam": "PHI",
         "lineupSlot": "WR",
         "lineupSlotId": 4,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": 2577417,
