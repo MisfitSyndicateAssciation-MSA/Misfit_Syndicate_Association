@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 16,
-  "updatedAt": "2026-12-23T22:11:03.356023+00:00",
+  "updatedAt": "2026-12-24T02:40:52.781551+00:00",
   "standings": [
     {
       "rank": 1,
@@ -193,7 +193,7 @@
       "awayScore": 0.0,
       "homeScore": 0.0,
       "awayProjection": 143.05,
-      "homeProjection": 140.15
+      "homeProjection": 140.88
     },
     {
       "week": 16,
@@ -201,7 +201,7 @@
       "homeTeamId": 9,
       "awayScore": 0.0,
       "homeScore": 0.0,
-      "awayProjection": 109.95,
+      "awayProjection": 110.13,
       "homeProjection": 131.32
     },
     {
@@ -210,7 +210,7 @@
       "homeTeamId": 4,
       "awayScore": 0.0,
       "homeScore": 0.0,
-      "awayProjection": 119.62,
+      "awayProjection": 120.12,
       "homeProjection": 122.86
     },
     {
@@ -220,7 +220,7 @@
       "awayScore": 0.0,
       "homeScore": 0.0,
       "awayProjection": 130.94,
-      "homeProjection": 121.58
+      "homeProjection": 121.52
     },
     {
       "week": 16,
@@ -228,8 +228,8 @@
       "homeTeamId": 3,
       "awayScore": 0.0,
       "homeScore": 0.0,
-      "awayProjection": 103.1,
-      "homeProjection": 107.62
+      "awayProjection": 90.59,
+      "homeProjection": 107.63
     }
   ],
   "rosters": {
@@ -852,7 +852,7 @@
         "nflTeam": "LV",
         "lineupSlot": "TE",
         "lineupSlotId": 6,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 4361579,
@@ -924,7 +924,7 @@
         "nflTeam": "PIT",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 4430871,
@@ -1708,7 +1708,7 @@
         "nflTeam": "MIN",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": -16027,
