@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 16,
-  "updatedAt": "2026-12-24T21:39:27.848019+00:00",
+  "updatedAt": "2026-12-25T01:51:37.456998+00:00",
   "standings": [
     {
       "rank": 1,
@@ -192,26 +192,26 @@
       "homeTeamId": 12,
       "awayScore": 0.0,
       "homeScore": 0.0,
-      "awayProjection": 143.03,
-      "homeProjection": 143.75
+      "awayProjection": 141.58,
+      "homeProjection": 139.9
     },
     {
       "week": 16,
       "awayTeamId": 11,
       "homeTeamId": 9,
-      "awayScore": 0.0,
+      "awayScore": 10.0,
       "homeScore": 0.0,
-      "awayProjection": 110.09,
-      "homeProjection": 131.32
+      "awayProjection": 111.79,
+      "homeProjection": 131.33
     },
     {
       "week": 16,
       "awayTeamId": 1,
       "homeTeamId": 4,
-      "awayScore": 0.0,
-      "homeScore": 0.0,
-      "awayProjection": 119.5,
-      "homeProjection": 119.54
+      "awayScore": 1.8,
+      "homeScore": 7.5,
+      "awayProjection": 121.56,
+      "homeProjection": 121.82
     },
     {
       "week": 16,
@@ -219,7 +219,7 @@
       "homeTeamId": 5,
       "awayScore": 0.0,
       "homeScore": 0.0,
-      "awayProjection": 130.94,
+      "awayProjection": 130.96,
       "homeProjection": 121.46
     },
     {
@@ -227,9 +227,9 @@
       "awayTeamId": 10,
       "homeTeamId": 3,
       "awayScore": 0.0,
-      "homeScore": 0.0,
-      "awayProjection": 90.6,
-      "homeProjection": 106.79
+      "homeScore": 1.0,
+      "awayProjection": 90.62,
+      "homeProjection": 105.51
     }
   ],
   "rosters": {
@@ -852,7 +852,7 @@
         "nflTeam": "LV",
         "lineupSlot": "TE",
         "lineupSlotId": 6,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": 4361579,
@@ -868,8 +868,8 @@
         "name": "Ladd McConkey",
         "position": "WR",
         "nflTeam": "LAC",
-        "lineupSlot": "WR",
-        "lineupSlotId": 4,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -958,8 +958,8 @@
         "name": "Elic Ayomanor",
         "position": "WR",
         "nflTeam": "TEN",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
+        "lineupSlot": "WR",
+        "lineupSlotId": 4,
         "injuryStatus": "ACTIVE"
       },
       {
