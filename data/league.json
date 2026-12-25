@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 16,
-  "updatedAt": "2026-12-25T08:23:44.042623+00:00",
+  "updatedAt": "2026-12-25T21:07:27.180187+00:00",
   "standings": [
     {
       "rank": 1,
@@ -191,36 +191,36 @@
       "awayTeamId": 6,
       "homeTeamId": 12,
       "awayScore": 0.0,
-      "homeScore": 7.4,
+      "homeScore": 23.9,
       "awayProjection": 141.58,
-      "homeProjection": 135.97
+      "homeProjection": 136.27
     },
     {
       "week": 16,
       "awayTeamId": 11,
       "homeTeamId": 9,
-      "awayScore": 10.0,
-      "homeScore": 0.0,
-      "awayProjection": 113.81,
-      "homeProjection": 131.33
+      "awayScore": 32.0,
+      "homeScore": 5.2,
+      "awayProjection": 120.17,
+      "homeProjection": 123.6
     },
     {
       "week": 16,
       "awayTeamId": 1,
       "homeTeamId": 4,
-      "awayScore": 4.3,
-      "homeScore": 18.5,
-      "awayProjection": 114.21,
-      "homeProjection": 116.85
+      "awayScore": 13.9,
+      "homeScore": 28.2,
+      "awayProjection": 111.56,
+      "homeProjection": 110.56
     },
     {
       "week": 16,
       "awayTeamId": 8,
       "homeTeamId": 5,
-      "awayScore": 0.0,
-      "homeScore": 0.0,
-      "awayProjection": 130.96,
-      "homeProjection": 121.46
+      "awayScore": 5.6,
+      "homeScore": 7.8,
+      "awayProjection": 120.95,
+      "homeProjection": 106.63
     },
     {
       "week": 16,
@@ -295,7 +295,7 @@
         "nflTeam": "SF",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "OUT"
       },
       {
         "playerId": 4426354,
@@ -313,7 +313,7 @@
         "nflTeam": "CLE",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": 3917232,
@@ -387,7 +387,7 @@
         "nflTeam": "ATL",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "OUT"
       },
       {
         "playerId": 4426502,
@@ -396,7 +396,7 @@
         "nflTeam": "ATL",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "OUT"
       },
       {
         "playerId": 4428331,
@@ -706,7 +706,7 @@
         "nflTeam": "TB",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "DOUBTFUL"
+        "injuryStatus": "OUT"
       },
       {
         "playerId": 4723086,
@@ -1088,7 +1088,7 @@
         "nflTeam": "CLE",
         "lineupSlot": "IR",
         "lineupSlotId": 21,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": 4688813,
@@ -1160,8 +1160,8 @@
         "name": "Chris Olave",
         "position": "WR",
         "nflTeam": "NO",
-        "lineupSlot": "WR",
-        "lineupSlotId": 4,
+        "lineupSlot": "FLEX",
+        "lineupSlotId": 23,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -1180,7 +1180,7 @@
         "nflTeam": "TEN",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "OUT"
       },
       {
         "playerId": 4361050,
@@ -1250,8 +1250,8 @@
         "name": "Khalil Shakir",
         "position": "WR",
         "nflTeam": "BUF",
-        "lineupSlot": "FLEX",
-        "lineupSlotId": 23,
+        "lineupSlot": "WR",
+        "lineupSlotId": 4,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -1270,7 +1270,7 @@
         "nflTeam": "CHI",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "OUT"
       },
       {
         "playerId": -16018,
@@ -1645,7 +1645,7 @@
         "nflTeam": "ATL",
         "lineupSlot": "TE",
         "lineupSlotId": 6,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": 16737,
@@ -1654,7 +1654,7 @@
         "nflTeam": "SF",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "OUT"
       },
       {
         "playerId": 3953687,
