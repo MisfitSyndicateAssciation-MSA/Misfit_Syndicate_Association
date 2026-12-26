@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 16,
-  "updatedAt": "2026-12-26T14:16:18.375288+00:00",
+  "updatedAt": "2026-12-26T18:57:24.652129+00:00",
   "standings": [
     {
       "rank": 1,
@@ -192,7 +192,7 @@
       "homeTeamId": 12,
       "awayScore": 0.0,
       "homeScore": 23.9,
-      "awayProjection": 142.22,
+      "awayProjection": 144.57,
       "homeProjection": 138.63
     },
     {
@@ -859,8 +859,8 @@
         "name": "Javonte Williams",
         "position": "RB",
         "nflTeam": "DAL",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
+        "lineupSlot": "FLEX",
+        "lineupSlotId": 23,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -877,8 +877,8 @@
         "name": "Jaylen Warren",
         "position": "RB",
         "nflTeam": "PIT",
-        "lineupSlot": "FLEX",
-        "lineupSlotId": 23,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -918,15 +918,6 @@
         "injuryStatus": "ACTIVE"
       },
       {
-        "playerId": 4361411,
-        "name": "Pat Freiermuth",
-        "position": "TE",
-        "nflTeam": "PIT",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
-      },
-      {
         "playerId": 4430871,
         "name": "Sean Tucker",
         "position": "RB",
@@ -963,10 +954,19 @@
         "injuryStatus": "ACTIVE"
       },
       {
-        "playerId": 5123663,
-        "name": "Isaac TeSlaa",
+        "playerId": 4686728,
+        "name": "Gunnar Helm",
+        "position": "TE",
+        "nflTeam": "TEN",
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
+        "injuryStatus": "ACTIVE"
+      },
+      {
+        "playerId": 4431466,
+        "name": "Jordan Watkins",
         "position": "WR",
-        "nflTeam": "DET",
+        "nflTeam": "SF",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
