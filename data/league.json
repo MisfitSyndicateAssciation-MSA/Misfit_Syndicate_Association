@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 16,
-  "updatedAt": "2026-12-26T18:57:24.652129+00:00",
+  "updatedAt": "2026-12-26T22:40:56.551425+00:00",
   "standings": [
     {
       "rank": 1,
@@ -190,10 +190,10 @@
       "week": 16,
       "awayTeamId": 6,
       "homeTeamId": 12,
-      "awayScore": 0.0,
+      "awayScore": 4.9,
       "homeScore": 23.9,
-      "awayProjection": 144.57,
-      "homeProjection": 138.63
+      "awayProjection": 139.65,
+      "homeProjection": 140.93
     },
     {
       "week": 16,
@@ -202,16 +202,16 @@
       "awayScore": 74.1,
       "homeScore": 28.5,
       "awayProjection": 131.23,
-      "homeProjection": 134.59
+      "homeProjection": 119.41
     },
     {
       "week": 16,
       "awayTeamId": 1,
       "homeTeamId": 4,
-      "awayScore": 35.4,
+      "awayScore": 43.4,
       "homeScore": 48.8,
-      "awayProjection": 107.78,
-      "homeProjection": 110.69
+      "awayProjection": 104.85,
+      "homeProjection": 104.0
     },
     {
       "week": 16,
@@ -219,17 +219,17 @@
       "homeTeamId": 5,
       "awayScore": 5.6,
       "homeScore": 49.8,
-      "awayProjection": 121.49,
+      "awayProjection": 121.45,
       "homeProjection": 115.36
     },
     {
       "week": 16,
       "awayTeamId": 10,
       "homeTeamId": 3,
-      "awayScore": 44.3,
+      "awayScore": 51.0,
       "homeScore": 17.2,
-      "awayProjection": 100.27,
-      "homeProjection": 103.03
+      "awayProjection": 97.58,
+      "homeProjection": 103.07
     }
   ],
   "rosters": {
@@ -1144,7 +1144,7 @@
         "nflTeam": "CIN",
         "lineupSlot": "RB",
         "lineupSlotId": 2,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "OUT"
       },
       {
         "playerId": 4567048,
@@ -1643,8 +1643,8 @@
         "name": "Kyle Pitts Sr.",
         "position": "TE",
         "nflTeam": "ATL",
-        "lineupSlot": "TE",
-        "lineupSlotId": 6,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -1697,8 +1697,8 @@
         "name": "T.J. Hockenson",
         "position": "TE",
         "nflTeam": "MIN",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
+        "lineupSlot": "TE",
+        "lineupSlotId": 6,
         "injuryStatus": "ACTIVE"
       },
       {
