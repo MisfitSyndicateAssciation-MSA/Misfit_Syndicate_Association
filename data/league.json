@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 16,
-  "updatedAt": "2026-12-25T21:07:27.180187+00:00",
+  "updatedAt": "2026-12-26T01:07:34.660938+00:00",
   "standings": [
     {
       "rank": 1,
@@ -192,44 +192,44 @@
       "homeTeamId": 12,
       "awayScore": 0.0,
       "homeScore": 23.9,
-      "awayProjection": 141.58,
-      "homeProjection": 136.27
+      "awayProjection": 141.57,
+      "homeProjection": 138.67
     },
     {
       "week": 16,
       "awayTeamId": 11,
       "homeTeamId": 9,
-      "awayScore": 32.0,
-      "homeScore": 5.2,
-      "awayProjection": 120.17,
-      "homeProjection": 123.6
+      "awayScore": 63.5,
+      "homeScore": 28.5,
+      "awayProjection": 130.06,
+      "homeProjection": 134.63
     },
     {
       "week": 16,
       "awayTeamId": 1,
       "homeTeamId": 4,
-      "awayScore": 13.9,
-      "homeScore": 28.2,
-      "awayProjection": 111.56,
-      "homeProjection": 110.56
+      "awayScore": 19.9,
+      "homeScore": 48.8,
+      "awayProjection": 108.76,
+      "homeProjection": 110.69
     },
     {
       "week": 16,
       "awayTeamId": 8,
       "homeTeamId": 5,
       "awayScore": 5.6,
-      "homeScore": 7.8,
-      "awayProjection": 120.95,
-      "homeProjection": 106.63
+      "homeScore": 22.6,
+      "awayProjection": 121.48,
+      "homeProjection": 108.18
     },
     {
       "week": 16,
       "awayTeamId": 10,
       "homeTeamId": 3,
-      "awayScore": 0.0,
-      "homeScore": 4.0,
-      "awayProjection": 90.62,
-      "homeProjection": 101.45
+      "awayScore": 35.3,
+      "homeScore": 17.2,
+      "awayProjection": 98.33,
+      "homeProjection": 103.04
     }
   ],
   "rosters": {
@@ -805,7 +805,7 @@
         "nflTeam": "CAR",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "DOUBTFUL"
       },
       {
         "playerId": 4035687,
@@ -1052,7 +1052,7 @@
         "nflTeam": "JAX",
         "lineupSlot": "RB",
         "lineupSlotId": 2,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": 15847,
@@ -1070,7 +1070,7 @@
         "nflTeam": "MIA",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": 4567750,
@@ -1270,7 +1270,7 @@
         "nflTeam": "CHI",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "OUT"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": -16018,
@@ -1551,8 +1551,8 @@
         "name": "Adonai Mitchell",
         "position": "WR",
         "nflTeam": "NYJ",
-        "lineupSlot": "WR",
-        "lineupSlotId": 4,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -1569,8 +1569,8 @@
         "name": "Denzel Boston",
         "position": "WR",
         "nflTeam": "CLE",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
+        "lineupSlot": "WR",
+        "lineupSlotId": 4,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -1600,7 +1600,7 @@
         "nflTeam": "ARI",
         "lineupSlot": "IR",
         "lineupSlotId": 21,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": 4685382,
