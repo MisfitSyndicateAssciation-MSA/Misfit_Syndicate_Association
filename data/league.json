@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 16,
-  "updatedAt": "2026-12-27T08:30:31.707810+00:00",
+  "updatedAt": "2026-12-27T15:36:54.293799+00:00",
   "standings": [
     {
       "rank": 1,
@@ -1270,7 +1270,7 @@
         "nflTeam": "CHI",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "DOUBTFUL"
       },
       {
         "playerId": -16018,
