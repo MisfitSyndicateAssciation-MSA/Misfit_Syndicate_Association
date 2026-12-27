@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 16,
-  "updatedAt": "2026-12-27T20:00:28.647271+00:00",
+  "updatedAt": "2026-12-27T23:42:31.923819+00:00",
   "standings": [
     {
       "rank": 1,
@@ -190,46 +190,46 @@
       "week": 16,
       "awayTeamId": 6,
       "homeTeamId": 12,
-      "awayScore": 41.2,
-      "homeScore": 66.2,
-      "awayProjection": 138.59,
-      "homeProjection": 135.33
+      "awayScore": 110.1,
+      "homeScore": 93.6,
+      "awayProjection": 134.88,
+      "homeProjection": 123.11
     },
     {
       "week": 16,
       "awayTeamId": 11,
       "homeTeamId": 9,
-      "awayScore": 93.8,
-      "homeScore": 39.4,
-      "awayProjection": 128.4,
-      "homeProjection": 113.14
+      "awayScore": 105.7,
+      "homeScore": 82.9,
+      "awayProjection": 129.9,
+      "homeProjection": 105.62
     },
     {
       "week": 16,
       "awayTeamId": 1,
       "homeTeamId": 4,
-      "awayScore": 64.1,
-      "homeScore": 69.4,
-      "awayProjection": 107.17,
-      "homeProjection": 110.43
+      "awayScore": 78.3,
+      "homeScore": 76.1,
+      "awayProjection": 95.81,
+      "homeProjection": 112.34
     },
     {
       "week": 16,
       "awayTeamId": 8,
       "homeTeamId": 5,
-      "awayScore": 30.5,
-      "homeScore": 77.8,
-      "awayProjection": 108.09,
-      "homeProjection": 114.11
+      "awayScore": 49.6,
+      "homeScore": 100.9,
+      "awayProjection": 107.46,
+      "homeProjection": 103.43
     },
     {
       "week": 16,
       "awayTeamId": 10,
       "homeTeamId": 3,
       "awayScore": 91.8,
-      "homeScore": 56.0,
-      "awayProjection": 112.14,
-      "homeProjection": 91.83
+      "homeScore": 92.9,
+      "awayProjection": 108.2,
+      "homeProjection": 101.51
     }
   ],
   "rosters": {
@@ -697,7 +697,7 @@
         "nflTeam": "NYJ",
         "lineupSlot": "WR",
         "lineupSlotId": 4,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": 4596448,
@@ -778,7 +778,7 @@
         "nflTeam": "KC",
         "lineupSlot": "K",
         "lineupSlotId": 17,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "OUT"
       },
       {
         "playerId": -16016,
