@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 16,
-  "updatedAt": "2026-12-27T23:42:31.923819+00:00",
+  "updatedAt": "2026-12-28T03:23:30.626612+00:00",
   "standings": [
     {
       "rank": 1,
@@ -190,46 +190,46 @@
       "week": 16,
       "awayTeamId": 6,
       "homeTeamId": 12,
-      "awayScore": 110.1,
-      "homeScore": 93.6,
-      "awayProjection": 134.88,
-      "homeProjection": 123.11
+      "awayScore": 120.9,
+      "homeScore": 95.5,
+      "awayProjection": 128.04,
+      "homeProjection": 122.13
     },
     {
       "week": 16,
       "awayTeamId": 11,
       "homeTeamId": 9,
       "awayScore": 105.7,
-      "homeScore": 82.9,
+      "homeScore": 86.9,
       "awayProjection": 129.9,
-      "homeProjection": 105.62
+      "homeProjection": 100.8
     },
     {
       "week": 16,
       "awayTeamId": 1,
       "homeTeamId": 4,
-      "awayScore": 78.3,
-      "homeScore": 76.1,
-      "awayProjection": 95.81,
-      "homeProjection": 112.34
+      "awayScore": 105.1,
+      "homeScore": 88.1,
+      "awayProjection": 111.4,
+      "homeProjection": 117.89
     },
     {
       "week": 16,
       "awayTeamId": 8,
       "homeTeamId": 5,
-      "awayScore": 49.6,
-      "homeScore": 100.9,
-      "awayProjection": 107.46,
-      "homeProjection": 103.43
+      "awayScore": 65.6,
+      "homeScore": 107.0,
+      "awayProjection": 96.23,
+      "homeProjection": 107.0
     },
     {
       "week": 16,
       "awayTeamId": 10,
       "homeTeamId": 3,
       "awayScore": 91.8,
-      "homeScore": 92.9,
+      "homeScore": 97.9,
       "awayProjection": 108.2,
-      "homeProjection": 101.51
+      "homeProjection": 104.95
     }
   ],
   "rosters": {
