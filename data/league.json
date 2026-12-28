@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 16,
-  "updatedAt": "2026-12-28T03:23:30.626612+00:00",
+  "updatedAt": "2026-12-28T12:05:53.596149+00:00",
   "standings": [
     {
       "rank": 1,
@@ -190,9 +190,9 @@
       "week": 16,
       "awayTeamId": 6,
       "homeTeamId": 12,
-      "awayScore": 120.9,
+      "awayScore": 123.2,
       "homeScore": 95.5,
-      "awayProjection": 128.04,
+      "awayProjection": 123.2,
       "homeProjection": 122.13
     },
     {
@@ -208,18 +208,18 @@
       "week": 16,
       "awayTeamId": 1,
       "homeTeamId": 4,
-      "awayScore": 105.1,
-      "homeScore": 88.1,
-      "awayProjection": 111.4,
-      "homeProjection": 117.89
+      "awayScore": 110.1,
+      "homeScore": 94.1,
+      "awayProjection": 110.1,
+      "homeProjection": 118.95
     },
     {
       "week": 16,
       "awayTeamId": 8,
       "homeTeamId": 5,
-      "awayScore": 65.6,
+      "awayScore": 67.5,
       "homeScore": 107.0,
-      "awayProjection": 96.23,
+      "awayProjection": 82.89,
       "homeProjection": 107.0
     },
     {
@@ -1290,7 +1290,7 @@
         "nflTeam": "DAL",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 3929630,
