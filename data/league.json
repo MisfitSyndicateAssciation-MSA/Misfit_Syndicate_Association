@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 17,
-  "updatedAt": "2026-12-29T12:51:11.717499+00:00",
+  "updatedAt": "2026-12-29T20:33:45.043608+00:00",
   "standings": [
     {
       "rank": 1,
@@ -192,8 +192,8 @@
       "homeTeamId": 6,
       "awayScore": 0.0,
       "homeScore": 0.0,
-      "awayProjection": 120.05,
-      "homeProjection": 136.84
+      "awayProjection": 119.54,
+      "homeProjection": 139.0
     },
     {
       "week": 17,
@@ -201,8 +201,8 @@
       "homeTeamId": 12,
       "awayScore": 0.0,
       "homeScore": 0.0,
-      "awayProjection": 135.94,
-      "homeProjection": 140.63
+      "awayProjection": 136.35,
+      "homeProjection": 140.64
     },
     {
       "week": 17,
@@ -210,8 +210,8 @@
       "homeTeamId": 4,
       "awayScore": 0.0,
       "homeScore": 0.0,
-      "awayProjection": 130.35,
-      "homeProjection": 120.28
+      "awayProjection": 129.62,
+      "homeProjection": 119.93
     },
     {
       "week": 17,
@@ -219,8 +219,8 @@
       "homeTeamId": 5,
       "awayScore": 0.0,
       "homeScore": 0.0,
-      "awayProjection": 110.77,
-      "homeProjection": 114.12
+      "awayProjection": 89.98,
+      "homeProjection": 113.95
     },
     {
       "week": 17,
@@ -228,8 +228,8 @@
       "homeTeamId": 3,
       "awayScore": 0.0,
       "homeScore": 0.0,
-      "awayProjection": 126.57,
-      "homeProjection": 106.72
+      "awayProjection": 126.51,
+      "homeProjection": 106.88
     }
   ],
   "rosters": {
@@ -823,7 +823,7 @@
         "nflTeam": "KC",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       }
     ],
     "6": [
@@ -895,8 +895,8 @@
         "name": "Chiefs D/ST",
         "position": "D/ST",
         "nflTeam": "KC",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
+        "lineupSlot": "D/ST",
+        "lineupSlotId": 16,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -906,15 +906,6 @@
         "nflTeam": "JAX",
         "lineupSlot": "QB",
         "lineupSlotId": 0,
-        "injuryStatus": "ACTIVE"
-      },
-      {
-        "playerId": 4688380,
-        "name": "Cam Ward",
-        "position": "QB",
-        "nflTeam": "TEN",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -940,8 +931,8 @@
         "name": "Browns D/ST",
         "position": "D/ST",
         "nflTeam": "CLE",
-        "lineupSlot": "D/ST",
-        "lineupSlotId": 16,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -949,24 +940,6 @@
         "name": "Elic Ayomanor",
         "position": "WR",
         "nflTeam": "TEN",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
-        "injuryStatus": "ACTIVE"
-      },
-      {
-        "playerId": 4686728,
-        "name": "Gunnar Helm",
-        "position": "TE",
-        "nflTeam": "TEN",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
-        "injuryStatus": "ACTIVE"
-      },
-      {
-        "playerId": 4431466,
-        "name": "Jordan Watkins",
-        "position": "WR",
-        "nflTeam": "SF",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
@@ -1362,7 +1335,7 @@
         "nflTeam": "NYG",
         "lineupSlot": "QB",
         "lineupSlotId": 0,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "DOUBTFUL"
       },
       {
         "playerId": 2991662,
