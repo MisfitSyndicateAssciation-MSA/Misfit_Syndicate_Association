@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 17,
-  "updatedAt": "2026-12-29T20:33:45.043608+00:00",
+  "updatedAt": "2026-12-30T01:34:29.894782+00:00",
   "standings": [
     {
       "rank": 1,
@@ -998,7 +998,7 @@
         "nflTeam": "WAS",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": -16030,
@@ -1243,7 +1243,7 @@
         "nflTeam": "CHI",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "DOUBTFUL"
+        "injuryStatus": "OUT"
       },
       {
         "playerId": -16018,
@@ -1335,7 +1335,7 @@
         "nflTeam": "NYG",
         "lineupSlot": "QB",
         "lineupSlotId": 0,
-        "injuryStatus": "DOUBTFUL"
+        "injuryStatus": "OUT"
       },
       {
         "playerId": 2991662,
