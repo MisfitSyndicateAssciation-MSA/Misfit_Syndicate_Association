@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 17,
-  "updatedAt": "2026-12-30T16:30:53.485387+00:00",
+  "updatedAt": "2026-12-30T22:24:48.462047+00:00",
   "standings": [
     {
       "rank": 1,
@@ -387,7 +387,7 @@
         "nflTeam": "ATL",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": 4426502,
@@ -742,7 +742,7 @@
         "nflTeam": "NE",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 4431611,
@@ -1070,7 +1070,7 @@
         "nflTeam": "MIA",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 4567750,
@@ -1591,7 +1591,7 @@
         "nflTeam": "DET",
         "lineupSlot": "RB",
         "lineupSlotId": 2,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": 4870808,
@@ -1645,7 +1645,7 @@
         "nflTeam": "ATL",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "QUESTIONABLE"
       },
       {
         "playerId": 16737,
