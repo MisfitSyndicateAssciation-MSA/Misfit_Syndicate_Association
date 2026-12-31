@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 17,
-  "updatedAt": "2026-12-31T02:55:33.567142+00:00",
+  "updatedAt": "2026-12-31T17:59:36.921013+00:00",
   "standings": [
     {
       "rank": 1,
@@ -192,8 +192,8 @@
       "homeTeamId": 6,
       "awayScore": 0.0,
       "homeScore": 0.0,
-      "awayProjection": 119.57,
-      "homeProjection": 139.21
+      "awayProjection": 119.58,
+      "homeProjection": 139.22
     },
     {
       "week": 17,
@@ -202,7 +202,7 @@
       "awayScore": 0.0,
       "homeScore": 0.0,
       "awayProjection": 136.35,
-      "homeProjection": 140.35
+      "homeProjection": 140.34
     },
     {
       "week": 17,
@@ -210,8 +210,8 @@
       "homeTeamId": 4,
       "awayScore": 0.0,
       "homeScore": 0.0,
-      "awayProjection": 129.59,
-      "homeProjection": 119.93
+      "awayProjection": 129.65,
+      "homeProjection": 119.95
     },
     {
       "week": 17,
@@ -219,8 +219,8 @@
       "homeTeamId": 5,
       "awayScore": 0.0,
       "homeScore": 0.0,
-      "awayProjection": 89.98,
-      "homeProjection": 113.96
+      "awayProjection": 89.96,
+      "homeProjection": 113.97
     },
     {
       "week": 17,
@@ -228,7 +228,7 @@
       "homeTeamId": 3,
       "awayScore": 0.0,
       "homeScore": 0.0,
-      "awayProjection": 126.48,
+      "awayProjection": 126.5,
       "homeProjection": 106.88
     }
   ],
