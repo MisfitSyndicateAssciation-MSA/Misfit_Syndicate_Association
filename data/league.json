@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 17,
-  "updatedAt": "2027-01-01T12:23:58.811447+00:00",
+  "updatedAt": "2027-01-01T20:15:28.462861+00:00",
   "standings": [
     {
       "rank": 1,
@@ -192,8 +192,8 @@
       "homeTeamId": 6,
       "awayScore": 15.0,
       "homeScore": 48.5,
-      "awayProjection": 126.33,
-      "homeProjection": 168.03
+      "awayProjection": 126.29,
+      "homeProjection": 169.5
     },
     {
       "week": 17,
@@ -210,8 +210,8 @@
       "homeTeamId": 4,
       "awayScore": 42.2,
       "homeScore": 17.6,
-      "awayProjection": 143.03,
-      "homeProjection": 123.24
+      "awayProjection": 146.54,
+      "homeProjection": 123.59
     },
     {
       "week": 17,
@@ -219,8 +219,8 @@
       "homeTeamId": 5,
       "awayScore": 0.0,
       "homeScore": 24.7,
-      "awayProjection": 90.01,
-      "homeProjection": 125.97
+      "awayProjection": 70.46,
+      "homeProjection": 111.64
     },
     {
       "week": 17,
@@ -228,7 +228,7 @@
       "homeTeamId": 3,
       "awayScore": 0.0,
       "homeScore": 0.0,
-      "awayProjection": 127.32,
+      "awayProjection": 127.3,
       "homeProjection": 106.89
     }
   ],
@@ -396,7 +396,7 @@
         "nflTeam": "ATL",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": 4428331,
@@ -724,7 +724,7 @@
         "nflTeam": "BUF",
         "lineupSlot": "WR",
         "lineupSlotId": 4,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "OUT"
       },
       {
         "playerId": 12483,
@@ -778,7 +778,7 @@
         "nflTeam": "KC",
         "lineupSlot": "K",
         "lineupSlotId": 17,
-        "injuryStatus": "ACTIVE"
+        "injuryStatus": "OUT"
       },
       {
         "playerId": -16016,
@@ -886,8 +886,8 @@
         "name": "Will Reichard",
         "position": "K",
         "nflTeam": "MIN",
-        "lineupSlot": "K",
-        "lineupSlotId": 17,
+        "lineupSlot": "Bench",
+        "lineupSlotId": 20,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -936,15 +936,6 @@
         "injuryStatus": "ACTIVE"
       },
       {
-        "playerId": 4883647,
-        "name": "Elic Ayomanor",
-        "position": "WR",
-        "nflTeam": "TEN",
-        "lineupSlot": "Bench",
-        "lineupSlotId": 20,
-        "injuryStatus": "ACTIVE"
-      },
-      {
         "playerId": 2969939,
         "name": "Jameis Winston",
         "position": "QB",
@@ -969,6 +960,15 @@
         "nflTeam": "NO",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
+        "injuryStatus": "ACTIVE"
+      },
+      {
+        "playerId": 4258620,
+        "name": "Andre Szmyt",
+        "position": "K",
+        "nflTeam": "CLE",
+        "lineupSlot": "K",
+        "lineupSlotId": 17,
         "injuryStatus": "ACTIVE"
       }
     ],
@@ -1180,7 +1180,7 @@
         "nflTeam": "TEN",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "OUT"
       },
       {
         "playerId": 4361050,
@@ -1290,7 +1290,7 @@
         "nflTeam": "DAL",
         "lineupSlot": "WR",
         "lineupSlotId": 4,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "DOUBTFUL"
       },
       {
         "playerId": 3929630,
@@ -1562,7 +1562,7 @@
         "nflTeam": "CLE",
         "lineupSlot": "WR",
         "lineupSlotId": 4,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": 4038441,
@@ -1645,7 +1645,7 @@
         "nflTeam": "ATL",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": 16737,
