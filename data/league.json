@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 17,
-  "updatedAt": "2027-01-01T03:56:26.807801+00:00",
+  "updatedAt": "2027-01-01T12:23:58.811447+00:00",
   "standings": [
     {
       "rank": 1,
@@ -191,36 +191,36 @@
       "awayTeamId": 11,
       "homeTeamId": 6,
       "awayScore": 15.0,
-      "homeScore": 23.9,
-      "awayProjection": 127.5,
-      "homeProjection": 145.37
+      "homeScore": 48.5,
+      "awayProjection": 126.33,
+      "homeProjection": 168.03
     },
     {
       "week": 17,
       "awayTeamId": 9,
       "homeTeamId": 12,
       "awayScore": 9.2,
-      "homeScore": 17.9,
-      "awayProjection": 133.97,
-      "homeProjection": 144.56
+      "homeScore": 22.9,
+      "awayProjection": 132.76,
+      "homeProjection": 148.17
     },
     {
       "week": 17,
       "awayTeamId": 1,
       "homeTeamId": 4,
-      "awayScore": 22.2,
+      "awayScore": 42.2,
       "homeScore": 17.6,
-      "awayProjection": 125.39,
-      "homeProjection": 124.56
+      "awayProjection": 143.03,
+      "homeProjection": 123.24
     },
     {
       "week": 17,
       "awayTeamId": 10,
       "homeTeamId": 5,
       "awayScore": 0.0,
-      "homeScore": 22.6,
+      "homeScore": 24.7,
       "awayProjection": 90.01,
-      "homeProjection": 125.04
+      "homeProjection": 125.97
     },
     {
       "week": 17,
@@ -1160,8 +1160,8 @@
         "name": "Chris Olave",
         "position": "WR",
         "nflTeam": "NO",
-        "lineupSlot": "FLEX",
-        "lineupSlotId": 23,
+        "lineupSlot": "WR",
+        "lineupSlotId": 4,
         "injuryStatus": "ACTIVE"
       },
       {
@@ -1241,8 +1241,8 @@
         "name": "Luther Burden III",
         "position": "WR",
         "nflTeam": "CHI",
-        "lineupSlot": "WR",
-        "lineupSlotId": 4,
+        "lineupSlot": "FLEX",
+        "lineupSlotId": 23,
         "injuryStatus": "ACTIVE"
       },
       {
