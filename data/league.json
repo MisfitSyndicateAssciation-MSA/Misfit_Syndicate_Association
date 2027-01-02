@@ -2,7 +2,7 @@
   "leagueId": 398889101,
   "season": 2026,
   "currentWeek": 17,
-  "updatedAt": "2027-01-01T20:15:28.462861+00:00",
+  "updatedAt": "2027-01-02T01:18:19.451533+00:00",
   "standings": [
     {
       "rank": 1,
@@ -192,8 +192,8 @@
       "homeTeamId": 6,
       "awayScore": 15.0,
       "homeScore": 48.5,
-      "awayProjection": 126.29,
-      "homeProjection": 169.5
+      "awayProjection": 126.3,
+      "homeProjection": 173.03
     },
     {
       "week": 17,
@@ -201,8 +201,8 @@
       "homeTeamId": 12,
       "awayScore": 9.2,
       "homeScore": 22.9,
-      "awayProjection": 132.76,
-      "homeProjection": 148.17
+      "awayProjection": 133.85,
+      "homeProjection": 133.56
     },
     {
       "week": 17,
@@ -210,8 +210,8 @@
       "homeTeamId": 4,
       "awayScore": 42.2,
       "homeScore": 17.6,
-      "awayProjection": 146.54,
-      "homeProjection": 123.59
+      "awayProjection": 150.54,
+      "homeProjection": 123.67
     },
     {
       "week": 17,
@@ -219,8 +219,8 @@
       "homeTeamId": 5,
       "awayScore": 0.0,
       "homeScore": 24.7,
-      "awayProjection": 70.46,
-      "homeProjection": 111.64
+      "awayProjection": 70.42,
+      "homeProjection": 111.63
     },
     {
       "week": 17,
@@ -228,8 +228,8 @@
       "homeTeamId": 3,
       "awayScore": 0.0,
       "homeScore": 0.0,
-      "awayProjection": 127.3,
-      "homeProjection": 106.89
+      "awayProjection": 128.27,
+      "homeProjection": 107.11
     }
   ],
   "rosters": {
@@ -250,7 +250,7 @@
         "nflTeam": "SF",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "DOUBTFUL"
+        "injuryStatus": "OUT"
       },
       {
         "playerId": 4258173,
@@ -295,7 +295,7 @@
         "nflTeam": "SF",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "OUT"
       },
       {
         "playerId": 4426354,
@@ -513,7 +513,7 @@
         "nflTeam": "SEA",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": -16002,
@@ -805,7 +805,7 @@
         "nflTeam": "CAR",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "OUT"
       },
       {
         "playerId": 4035687,
@@ -1362,7 +1362,7 @@
         "nflTeam": "NYG",
         "lineupSlot": "QB",
         "lineupSlotId": 0,
-        "injuryStatus": "OUT"
+        "injuryStatus": "INJURY_RESERVE"
       },
       {
         "playerId": 2991662,
@@ -1454,7 +1454,7 @@
         "nflTeam": "ARI",
         "lineupSlot": "TE",
         "lineupSlotId": 6,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "ACTIVE"
       },
       {
         "playerId": 4430737,
@@ -1627,7 +1627,7 @@
         "nflTeam": "PHI",
         "lineupSlot": "WR",
         "lineupSlotId": 4,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "OUT"
       },
       {
         "playerId": 2577417,
@@ -1654,7 +1654,7 @@
         "nflTeam": "SF",
         "lineupSlot": "Bench",
         "lineupSlotId": 20,
-        "injuryStatus": "QUESTIONABLE"
+        "injuryStatus": "OUT"
       },
       {
         "playerId": 3953687,
